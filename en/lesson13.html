@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 13 — Man as the Measure: Humanism and Secular Ethics | Ethics Year 1</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  .tvrdnja .gumbi{flex-wrap:wrap}
+  .vremeplov{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+  .vremeplov button{font:inherit;cursor:pointer;background:var(--bijela);border:2px solid var(--papirus-tamni);
+    border-radius:999px;padding:8px 18px;font-weight:600;color:var(--plava)}
+  .vremeplov button:hover{border-color:var(--terakota)}
+  .vremeplov button.aktivan{background:var(--plava);border-color:var(--plava);color:#fff}
+  .vremeplov-izlaz{background:var(--bijela);border:1px solid var(--papirus-tamni);border-radius:var(--radius);
+    padding:20px 24px;box-shadow:var(--sjena);min-height:120px}
+  .vremeplov-izlaz .godina{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--terakota)}
+  .vremeplov-izlaz h3{margin:.2em 0 .5em}
+  .smjer{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin:24px 0}
+  .smjer .card{text-align:center}
+  .smjer .strelica{font-size:2rem;color:var(--terakota);text-align:center}
+  @media(max-width:620px){.smjer{grid-template-columns:1fr}.smjer .strelica{transform:rotate(90deg)}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Ethics <span>&middot;</span> Year 1</a>
+    <nav>
+      <a href="#from-above">Morality from above</a>
+      <a href="#renaissance">Humanism</a>
+      <a href="#reason">Secular ethics</a>
+      <a href="#objections">Objections</a>
+      <a href="#quiz">Quiz</a>
+      <a class="jezik" href="../lekcija13.html" hreflang="hr" lang="hr">HR</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lesson 13</span>
+    <h1>Man as the Measure</h1>
+    <p class="lead">For centuries, the answer to “why is this right?” was: <strong>because God said so</strong>. Then
+    some people began to look for the answer <em>in the human being</em> as well: in our reason, dignity and compassion.
+    This is the story of humanism and of an ethics that does not appeal to heaven.</p>
+    <div class="meander" aria-hidden="true"></div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Learning outcomes</span>
+    <p style="margin-bottom:0">After this lesson you should be able to: explain how <strong>religious ethics</strong>
+    grounds morality; distinguish <strong>theocentrism</strong> from <strong>anthropocentrism</strong>; explain what
+    <strong>Renaissance humanism</strong> is and name at least three humanists (one Croatian); explain Protagoras’s
+    sentence “man is the measure of all things”; distinguish <strong>heteronomy</strong> from <strong>autonomy</strong>;
+    explain what <strong>secular ethics</strong> is; and name at least two objections to humanism and the replies to them.</p>
+  </div>
+
+  <h2 id="intro">1. Who told you that was right?</h2>
+  <p>Imagine your younger brother or sister asks: <em>“Why is stealing wrong?”</em> What would you say? Before reading
+  on, pick the answer that is <strong>closest</strong> to yours. There is no wrong one.</p>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">To begin</span>
+    <p><strong>“Why is stealing wrong?”</strong></p>
+    <div class="izbor" id="izbor-uvod">
+      <button data-k="a">Because it’s a sin. God said “You shall not steal.”</button>
+      <button data-k="b">Because it’s against the law and you’ll be punished.</button>
+      <button data-k="c">Because you’d feel awful if someone stole your things.</button>
+      <button data-k="d">Because a society where everyone steals couldn’t work.</button>
+    </div>
+    <div class="odgovor" id="odg-uvod"></div>
+  </div>
+
+  <p>You have just done something philosophers call <strong>grounding morality</strong>: you tried to say <em>where</em>
+  a rule comes from and <em>why</em> it binds us. Throughout history the answers to that question have changed, and this
+  lesson follows one great shift: <strong>from God as the measure to the human being as the measure</strong>.</p>
+
+  <div class="smjer">
+    <div class="card">
+      <span class="ikona">&#9729;&#65039;</span>
+      <h3 style="margin-bottom:.2em">Morality from above</h3>
+      <p style="margin:0">Good is what God commands.</p>
+    </div>
+    <div class="strelica" aria-hidden="true">&#10140;</div>
+    <div class="card">
+      <span class="ikona">&#129489;</span>
+      <h3 style="margin-bottom:.2em">Morality from the human</h3>
+      <p style="margin:0">Good is what protects human dignity and well-being.</p>
+    </div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="from-above">2. Morality from above: how religions understood morality</h2>
+  <p>For most of human history, morality was not something each person decided alone. It was <strong>given</strong>,
+  by someone higher: God, the gods or the sacred order of the world. Rules were carved in stone, written in holy books
+  and handed down from generation to generation.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">&#128220;</span>
+      <h3>Commandment</h3>
+      <p>Moses receives the <strong>Ten Commandments</strong> on Mount Sinai: “You shall not kill”, “You shall not
+      steal”, “Honour your father and mother”. The rule holds because it comes from God. Jewish tradition counts as many
+      as 613 commandments, and Islam has <strong>sharia</strong>, God’s law.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">&#9878;&#65039;</span>
+      <h3>Reward and punishment</h3>
+      <p>Whoever breaks God’s commandment commits a <strong>sin</strong>. In many religions a judgement awaits after
+      death: heaven or hell. In Hinduism and Buddhism deeds return through <strong>karma</strong> and rebirth.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">&#127968;</span>
+      <h3>Everyone in their place</h3>
+      <p>Medieval people imagined the world as a great <strong>chain of being</strong>: God at the top, then angels,
+      humans, animals, plants, stones. Being good meant fulfilling the place you had been given.</p>
+    </div>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Definition</span>
+    <h3>Theocentrism and religious ethics</h3>
+    <p><strong>Theocentrism</strong> (Gk. <em>theos</em>, god, and Lat. <em>centrum</em>, centre) is a worldview with
+    <strong>God</strong> at its centre. Everything, including human life, has meaning through its relation to God.</p>
+    <p style="margin-bottom:0"><strong>Religious ethics</strong> grounds morality in God’s will, revelation (sacred texts)
+    and the tradition of a religious community. To the question “why is this good?” it ultimately answers: <em>because
+    it agrees with what God wills</em>.</p>
+  </div>
+
+  <p>Don’t conclude from this that religious morality was only fear of punishment. Religions gave people
+  <strong>shared values, meaning and community</strong>. Christianity put love of God and neighbour at the centre, and
+  monasteries gave rise to the first hospitals, orphanages and schools. Remember the <strong>golden rule</strong> from
+  the last lesson: we found it in almost every religion.</p>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Remember Euthyphro</span>
+    <p style="margin-bottom:0">In Lesson 12 Socrates asked: <em>“Is something good because the gods love it, or do the gods
+    love it because it is good?”</em> If the second is true, then good exists independently of any command, and a person
+    can, at least in principle, find it <strong>through their own reason</strong>. That is the road humanists will take.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="renaissance">3. The human steps into the centre: humanism</h2>
+
+  <div class="mit">
+    <div class="simbol">&#128207;</div>
+    <div>
+      <span class="pojam">Protagoras, 5th c. BC</span>
+      <h3>“Man is the measure of all things”</h3>
+      <p>The idea is not new. The Greek sophist <strong>Protagoras</strong> claimed almost 2,500 years ago: <em>“Man is
+      the measure of all things: of the things that are, that they are, and of the things that are not, that they are
+      not.”</em> In other words, there is no view “from above”, only a human view of the world. About the gods he said he
+      could not know whether they exist, because the question is obscure and human life is short.</p>
+      <p style="margin-bottom:0">The Athenians were appalled. According to tradition, his books were publicly burned.</p>
+    </div>
+  </div>
+
+  <p>Almost two thousand years later, in 14th- and 15th-century Italy, people began reading the ancient Greeks and
+  Romans again. The period is called the <strong>Renaissance</strong> (French for “rebirth”), and the movement of
+  scholars who sparked that rebirth is called <strong>humanism</strong>. Watch the video to see how it all began.</p>
+
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/_uq9fUmFHL0"
+      title="Video: Renaissance Humanism – The Origin and History" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TheoEngage: <em>Renaissance Humanism &ndash; The Origin &amp; History</em>. Video not working?
+  <a href="https://www.youtube.com/watch?v=_uq9fUmFHL0" target="_blank" rel="noopener">Open it on YouTube</a>.</p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">While you watch</span>
+    <p style="margin-bottom:0">Write down <strong>three names</strong> mentioned in the video and one sentence for each:
+    who was this? Then answer: <strong>what changed in the Renaissance view of the human being</strong> compared with
+    the Middle Ages?</p>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Definition</span>
+    <h3>Humanism</h3>
+    <p><strong>Humanism</strong> (Lat. <em>humanus</em>, human) has two meanings that should be kept apart:</p>
+    <p><strong>1. Renaissance humanism</strong> (14th&ndash;16th c.) is a cultural and educational movement that returns
+    to ancient authors and studies the <em>studia humanitatis</em>: grammar, rhetoric, poetry, history and moral
+    philosophy. It puts the <strong>human being</strong>, with their dignity, freedom and abilities, at the centre of
+    attention.</p>
+    <p style="margin-bottom:0"><strong>2. Modern (secular) humanism</strong> is a life stance according to which people
+    can live a meaningful and moral life <strong>without relying on religion</strong>, using reason, science and
+    compassion. It takes <strong>human dignity and well-being</strong> as the foundation of morality.</p>
+  </div>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Important, and often misunderstood</span>
+    <p style="margin-bottom:0">Renaissance humanists were almost all <strong>believers</strong>, and many were priests.
+    They did not reject God; they said: God gave humans reason and freedom, so humans should use them. This strand is
+    called <strong>Christian humanism</strong>. Only much later, from the Enlightenment onwards, did some humanists say
+    that morality does not need God at all.</p>
+  </div>
+
+  <h3>Four humanists worth meeting</h3>
+
+  <div class="mit">
+    <div class="simbol">&#9968;&#65039;</div>
+    <div>
+      <span class="pojam">Francesco Petrarca (1304&ndash;1374)</span>
+      <h3>The poet on the mountaintop</h3>
+      <p>He is called the “father of humanism”. In 1336 he climbed Mont Ventoux just to see the view, which was unusual
+      at the time. At the top he opened a book by Saint Augustine and read that people travel to admire mountains and
+      seas, and <em>neglect themselves</em>. He closed the book and, as he writes, “turned my inner eye upon myself”.</p>
+      <p style="margin-bottom:0">That is humanism in miniature: curiosity about the world, but even more about the
+      <strong>inner life of the human being</strong>.</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">&#129422;</div>
+    <div>
+      <span class="pojam">Giovanni Pico della Mirandola (1463&ndash;1494)</span>
+      <h3>The chameleon</h3>
+      <p>At just 23 he wrote the <em>Oration on the Dignity of Man</em> (1486), called the “manifesto of the
+      Renaissance”. In it God speaks to Adam roughly like this:</p>
+      <p><em>“We have given you, Adam, no fixed place, no form of your own, no particular function. All other things have
+      a nature bounded by laws. You, constrained by nothing, shall determine your own nature by your free will. You can
+      sink to the level of the beasts or rise to the divine.”</em> (free translation)</p>
+      <p style="margin-bottom:0">The chain of being collapses: the human being <strong>has no preassigned place</strong>.
+      Like a chameleon, we become what we make of ourselves. That is a gift, but also a great responsibility.</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">&#128218;</div>
+    <div>
+      <span class="pojam">Erasmus of Rotterdam (c. 1466&ndash;1536)</span>
+      <h3>“The prince of humanists”</h3>
+      <p style="margin-bottom:0">A Dutch priest and the most famous scholar of his age. In <em>The Praise of Folly</em>
+      (1511) he wittily mocks superstition, greedy church dignitaries and the wars waged by Christian rulers. He believed
+      that education makes people better and that peace is worth more than any victory.</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">&#127469;&#127479;</div>
+    <div>
+      <span class="pojam">Marko Marulić (1450&ndash;1524)</span>
+      <h3>The man from Split whom all Europe read</h3>
+      <p>The “father of Croatian literature” wrote <em>Judita</em> in 1501, the first great epic in the Croatian language,
+      and his Latin work on how to live a good and virtuous life, <em>De institutione bene vivendi</em>, was translated and
+      read across Europe. He was a typical <strong>Christian humanist</strong>, combining ancient learning with Christian faith.</p>
+      <p style="margin-bottom:0"><strong>Fun fact:</strong> Marulić is considered the first author to use the word
+      <em>psychology</em> in the title of a work.</p>
+    </div>
+  </div>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead>
+        <tr><th>&nbsp;</th><th>MIDDLE AGES (theocentrism)</th><th>RENAISSANCE (anthropocentrism)</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Centre of the world</th><td>God</td><td>The human being (created by God, but free)</td></tr>
+        <tr><th>Earthly life</th><td>A passing preparation for eternal life</td><td>Valuable in itself, to be lived to the full</td></tr>
+        <tr><th>Main authority</th><td>Scripture and the Church</td><td>Alongside them, ancient authors, reason and experience</td></tr>
+        <tr><th>Human place</th><td>Fixed in advance (estates, chain of being)</td><td>Humans shape themselves (Pico)</td></tr>
+        <tr><th>Model in art</th><td>Saints, flat figures, gold background</td><td>The human body, perspective, portraits of real people</td></tr>
+        <tr><th>Virtue</th><td>Humility and obedience</td><td>Developing all of one’s abilities</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <details class="akordeon">
+    <summary>Where does the word “humanist” come from?</summary>
+    <p style="margin-bottom:0">Italian students in the 15th century called teachers of classical languages and literature
+    <em>umanista</em>, much as someone today might say “the Latin teacher”. The word <strong>humanism</strong> for the
+    whole movement was coined only in 1808 in Germany. So Renaissance humanists did not know they were “humanists” in our
+    sense.</p>
+  </details>
+
+  <hr class="razdjelnik">
+
+  <h2 id="time-machine">4. Time machine: same question, different answers</h2>
+  <p>Let’s put the same question, <strong>“Why shouldn’t I lie?”</strong>, to people from different centuries. Click a year.</p>
+
+  <div class="vremeplov" id="vremeplov">
+    <button data-k="1200">1200</button>
+    <button data-k="1490">1490</button>
+    <button data-k="1785">1785</button>
+    <button data-k="1948">1948</button>
+    <button data-k="danas">Today</button>
+  </div>
+  <div class="vremeplov-izlaz" id="vremeplov-izlaz">
+    <p style="margin:0;color:var(--siva)">Choose a year above.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="reason">5. From humanism to secular ethics</h2>
+  <p>Renaissance humanists put the human being at the centre, but still grounded morality in God. The next step was
+  taken by the <strong>Enlightenment</strong> in the 18th century: can morality be grounded <em>only</em> in what all
+  humans share, whether or not they believe?</p>
+
+  <blockquote>
+    Enlightenment is man’s emergence from his self-incurred immaturity. <em>Sapere aude!</em>
+    Have the courage to use your own reason!
+    <footer>Immanuel Kant, <em>An Answer to the Question: What Is Enlightenment?</em> (1784)</footer>
+  </blockquote>
+
+  <p>“Immature”, says Kant, is anyone who does not think for themselves but waits for others to tell them what is good:
+  a book, a priest, a doctor, a ruler. A grown-up has the courage to think it through.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">&#128279;</span>
+      <h3>Heteronomy</h3>
+      <p>(Gk. <em>heteros</em>, other, and <em>nomos</em>, law) <strong>Someone else gives me the law</strong>: God,
+      tradition, parents, the state. I behave well because I was told to or because I fear punishment.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">&#128273;</span>
+      <h3>Autonomy</h3>
+      <p>(Gk. <em>autos</em>, self) <strong>I give the law to myself</strong>, through my own reason. It doesn’t mean
+      “I do what I like”, but: I follow a rule because I <em>see</em> it is right, not because I was ordered to.</p>
+    </div>
+  </div>
+
+  <p>Kant himself was a believer, but he held that morality must hold <strong>for every rational being</strong>. So he
+  proposed a test: <em>act only on that rule which you can will to become a universal law</em>. And he added: <em>never
+  treat a human being merely as a means, but always also as an end</em>. A human being has <strong>dignity</strong>, not
+  a price.</p>
+
+  <p>Other philosophers took other roads. The Scottish philosopher <strong>David Hume</strong> argued that morality
+  springs from <strong>feeling</strong>, especially sympathy with others. The Englishman <strong>Jeremy Bentham</strong>
+  said that good is whatever brings the most happiness and the least suffering. About animals he wrote: <em>“The
+  question is not, Can they reason? nor, Can they talk? but, Can they suffer?”</em></p>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Definition</span>
+    <h3>Secular ethics</h3>
+    <p style="margin-bottom:0"><strong>Secular ethics</strong> (Lat. <em>saeculum</em>, world, age) is ethics that grounds
+    morality <strong>without appealing to religion</strong>, in what all people can reach regardless of faith:
+    <strong>reason</strong>, <strong>compassion (empathy)</strong>, the <strong>consequences</strong> of our actions and
+    <strong>human dignity</strong>. Secular ethics is not necessarily <em>against</em> religion. It simply looks for
+    reasons that both believers and non-believers can accept.</p>
+  </div>
+
+  <h3>The big test: the Universal Declaration of Human Rights</h3>
+  <p>After the horrors of the Second World War, the United Nations in 1948 had to write down rights that apply to
+  <strong>all</strong> people: Christians, Muslims, Jews, Hindus, Buddhists, Confucians and atheists. The drafting
+  committee included, among others, the American Eleanor Roosevelt, the Lebanese Orthodox Christian Charles Malik, the
+  Chinese Confucian P. C. Chang and the French Jew René Cassin.</p>
+
+  <blockquote>
+    All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and
+    should act towards one another in a spirit of brotherhood.
+    <footer>Universal Declaration of Human Rights, Article 1 (1948)</footer>
+  </blockquote>
+
+  <p>Notice: the article names neither God nor nature as the source of rights, and <strong>on purpose</strong>. That way
+  anyone could accept it, and every reader can supply their own reason <em>why</em> it is true.</p>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">The most famous quip about human rights</span>
+    <p style="margin-bottom:0">The Catholic philosopher <strong>Jacques Maritain</strong> took part in UNESCO’s discussion of
+    human rights and described how representatives of completely opposed worldviews agreed on a list of rights. Asked how
+    that was possible, he replied: <em>“Yes, we agree about the rights, but on condition that no one asks us why.”</em>
+    A believer and a humanist can agree on <strong>what</strong> is right and differ on <strong>why</strong>.</p>
+  </div>
+
+  <h3>Modern humanism</h3>
+  <p>Today there are humanist associations all over the world, united in <strong>Humanists International</strong>.
+  Their <strong>Amsterdam Declaration</strong> (first in 1952, renewed in 2002 and 2022) describes humanism roughly like this:</p>
+
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    <div class="card"><span class="ikona">&#129504;</span><h3>Reason</h3><p style="margin:0">We understand the world through
+    science and critical thinking, not revelation.</p></div>
+    <div class="card"><span class="ikona">&#10084;&#65039;</span><h3>Compassion</h3><p style="margin:0">Morality springs from
+    human nature: care for others, empathy, the well-being of every being that can suffer.</p></div>
+    <div class="card"><span class="ikona">&#9878;&#65039;</span><h3>Dignity</h3><p style="margin:0">Every person has worth and
+    rights, regardless of faith, sex, origin or opinion.</p></div>
+    <div class="card"><span class="ikona">&#127793;</span><h3>Responsibility</h3><p style="margin:0">This is the only life we
+    know we have, so we don’t wait for meaning; we build it ourselves and together with others.</p></div>
+  </div>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead>
+        <tr><th>&nbsp;</th><th>RELIGIOUS ETHICS</th><th>SECULAR (HUMANIST) ETHICS</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Source of morality</th><td>God’s will, revelation, tradition</td><td>Reason, compassion, human experience</td></tr>
+        <tr><th>Measure of right</th><td>God</td><td>The human being: their dignity and well-being</td></tr>
+        <tr><th>Where rules are written</th><td>Sacred texts (Bible, Qur’an, Torah&hellip;)</td><td>Nowhere final: tested in discussion and open to correction</td></tr>
+        <tr><th>Why be good?</th><td>Out of love for God and neighbour; for salvation</td><td>Because others can suffer and be happy just as I can</td></tr>
+        <tr><th>Attitude to authority</th><td>Trust in God’s word and the community of believers</td><td>Autonomy: “think for yourself”</td></tr>
+        <tr><th>Strength</th><td>A firm anchor, community, hope, clear rules</td><td>Reasons everyone can accept; openness to change</td></tr>
+        <tr><th>Weakness (say critics)</th><td>Rules are hard to change; what about non-believers?</td><td>Who decides what well-being is? Risk of relativism</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Exercise: who is the measure?</h3>
+  <p>For each statement decide whether it grounds morality <strong>in God</strong> (religious ethics) or <strong>in the
+  human being</strong> (humanist, secular ethics).</p>
+  <div class="sort-igra" id="igra"></div>
+  <p class="rezultat" id="rez-igra"></p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="objections">6. But&hellip; which human? Objections to humanism</h2>
+  <p>Serious ethics doesn’t trust ideas without objections. “Man is the measure” sounds nice, but hides hard questions.
+  Open each objection and read how a humanist would reply.</p>
+
+  <details class="akordeon">
+    <summary>1. “Then why not a pig?” (Plato)</summary>
+    <p>In Plato’s dialogue <em>Theaetetus</em>, Socrates teases Protagoras: if everyone is the measure of what seems true
+    to them, why not say a <strong>pig</strong> or a <strong>baboon</strong> is the measure of all things? If everyone is
+    the measure, nobody is wrong, including those who say Protagoras is wrong.</p>
+    <p style="margin-bottom:0"><strong>Humanist reply:</strong> “Man as the measure” does not mean “me as the measure”. The
+    measure is not my passing feeling, but <em>what all humans share</em>: the capacity to suffer, the need for freedom,
+    dignity. We can argue about that and be wrong.</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>2. “If there is no God, everything is permitted” (Dostoevsky)</summary>
+    <p>This idea is attributed to Ivan, a character in <em>The Brothers Karamazov</em> by the Russian writer
+    <strong>Fyodor Dostoevsky</strong>. Without a supreme judge, he argues, nothing truly binds us, so there is no final
+    answer even to crime.</p>
+    <p style="margin-bottom:0"><strong>Humanist reply:</strong> Suffering hurts just as much whether anyone believes in God
+    or not. If I care about others only because I fear punishment, is that morality at all? Remember the Ring of Gyges
+    from Lesson 1: the real question is whether a person would be good even when <em>nobody</em> is watching.</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>3. “Dictators also talked about the new man”</summary>
+    <p>In the 20th century totalitarian regimes promised paradise on earth and the creation of a “new man”, and killed
+    millions along the way. Some critics say: when humans put themselves in God’s place, there is no one left to stop them.</p>
+    <p style="margin-bottom:0"><strong>Humanist reply:</strong> That is exactly why humanism insists on the <em>dignity of
+    every individual</em> and on human rights that hold even against the state. A regime that sacrifices people for an
+    idea is not humanist; it has betrayed humanism. Still, the objection matters: it reminds us that reason too can be abused.</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>4. “Religions already said that” (Christian humanism)</summary>
+    <p>Many believers say: the idea of the priceless worth of every person did not arise against religion, but out of it.
+    In the Bible humans are created “in the image of God”, so they have a dignity no one can take away. Pico and Marulić
+    were believers.</p>
+    <p style="margin-bottom:0"><strong>Reply:</strong> There is no real conflict here. Religious and secular ethics often reach
+    <strong>the same conclusions</strong> by different roads. That is exactly what the 1948 Declaration showed: they agreed
+    on the “what” and differed on the “why”.</p>
+  </details>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilemma: the promise on the island</span>
+    <p>After a shipwreck you are on a desert island with a friend. He is dying and begs you: “Promise me you’ll give my
+    savings to my daughter.” You promise. You are rescued, and nobody in the world knows about the promise. The savings
+    would come in very handy for you.</p>
+    <p><strong>Why would you keep the promise?</strong></p>
+    <div class="izbor" id="izbor-otok">
+      <button data-k="a">God sees everything, even what people don’t.</button>
+      <button data-k="b">For the daughter: she is a real person and the money is hers.</button>
+      <button data-k="c">I wouldn’t keep it. Nobody knows, and the dead don’t care.</button>
+      <button data-k="d">For myself: I don’t want to be someone who betrays a friend.</button>
+    </div>
+    <div class="odgovor" id="odg-otok"></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilemma: the rule “we’ve always done it this way”</span>
+    <p>Until the middle of the 20th century, many schools, including in Croatia, <strong>forced left-handed children to
+    write with their right hand</strong>. Left-handedness was seen as a flaw, and in places as something “sinister”
+    (Lat. <em>sinister</em> means both “left” and “ominous”). What is the best reason to abolish that rule?</p>
+    <div class="izbor" id="izbor-ruka">
+      <button data-k="a">The ministry decided so.</button>
+      <button data-k="b">The rule makes children suffer and benefits no one.</button>
+      <button data-k="c">These days it’s simply modern.</button>
+    </div>
+    <div class="odgovor" id="odg-ruka"></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="overview">7. Key terms</h2>
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead>
+        <tr><th>Term</th><th>In short</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Theocentrism</th><td>God is the centre of the world and the measure of all</td></tr>
+        <tr><th>Anthropocentrism</th><td>The human being is the centre of attention and the measure of value</td></tr>
+        <tr><th>Religious ethics</th><td>Morality grounded in God’s will, revelation and tradition</td></tr>
+        <tr><th>Renaissance humanism</th><td>14th&ndash;16th c. movement: return to antiquity, human dignity and freedom</td></tr>
+        <tr><th>Secular humanism</th><td>A meaningful, moral life without religion, based on reason and compassion</td></tr>
+        <tr><th>Heteronomy</th><td>Someone else gives me the moral law</td></tr>
+        <tr><th>Autonomy</th><td>I give myself the moral law, through my own reason</td></tr>
+        <tr><th>Secular ethics</th><td>Ethics with reasons both believers and non-believers can accept</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <blockquote>
+    The Middle Ages asked: “What does God want from man?” Humanism added: “What is man, and what can he become?”
+    Secular ethics asks: “Which reasons can we accept together, whatever we believe?”
+  </blockquote>
+
+  <hr class="razdjelnik">
+
+  <h2 id="quiz">8. Check yourself</h2>
+  <p>Answer without scrolling up. Clicking an answer shows the explanation immediately.</p>
+
+  <div class="kviz" id="kviz-blok"></div>
+  <p class="rezultat" id="rez-kviz"></p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Final tasks</span>
+    <h3>Choose one</h3>
+    <p><strong>1. Oration on Dignity 2.0.</strong> Pico wrote his <em>Oration</em> at 23. Write your own short speech
+    (8&ndash;10 sentences) on what makes a human being valuable. What would you emphasise: reason, freedom, love,
+    creativity, something else?</p>
+    <p><strong>2. A rule under the microscope.</strong> Choose one rule you follow (at home, at school, in your faith, in
+    society). Justify it once <em>religiously</em> (if someone does) and once <em>secularly</em>. Do both justifications
+    reach the same conclusion?</p>
+    <p style="margin-bottom:0"><strong>3. Protagoras or Plato?</strong> In 8&ndash;10 sentences answer: is man the measure of
+    all things? If so, how do we avoid concluding that everyone is right? If not, what is the measure?</p>
+  </div>
+
+  <a class="povratak" href="index.html">Back to the course overview</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lesson 13 &middot; Ethics, Year 1 of secondary school</p>
+  </div>
+</footer>
+
+<script>
+function postaviIzbor(idIzbor, idOdgovor, tekstovi){
+  const blok = document.getElementById(idIzbor);
+  const izlaz = document.getElementById(idOdgovor);
+  blok.querySelectorAll('button').forEach(b => {
+    b.addEventListener('click', () => {
+      blok.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+      b.classList.add('aktivan');
+      izlaz.innerHTML = tekstovi[b.dataset.k];
+      izlaz.classList.add('vidljiv');
+    });
+  });
+}
+
+postaviIzbor('izbor-uvod','odg-uvod',{
+  a:"<strong>Morality from above.</strong> The rule holds because God gave it. That is how most people grounded morality for centuries, and how many believers ground it today. In this lesson we call it <em>religious ethics</em>.",
+  b:"<strong>Fear of punishment.</strong> Small children think this way, but so do many adults. But law is not the same as morality (remember the course introduction): would stealing be fine if nobody could ever find out? If your answer is “no”, then the reason must lie somewhere else.",
+  c:"<strong>Empathy and the golden rule.</strong> You put yourself in the other person’s place. This answer needs neither God nor the police, just the human capacity to feel with others. Much of <em>humanist</em> ethics is built on it.",
+  d:"<strong>Reason and consequences.</strong> You think about what would happen if everyone did it. That is almost exactly Kant’s test and the utilitarians’ thinking. It is <em>secular ethics</em> in pure form: a reason anyone can accept, believer or not."
+});
+
+postaviIzbor('izbor-otok','odg-otok',{
+  a:"<strong>The religious answer.</strong> For a believer there is no situation where “nobody sees”. The promise was made before God too. That is the strength of religious ethics: it binds even without witnesses. A humanist would only ask: would the promise hold if there were no God? If the believer says “yes, because of the daughter”, the two answers meet.",
+  b:"<strong>The humanist answer.</strong> The measure is a real person who would be wronged: the daughter has a right to her father’s estate whether or not she knows about the promise. Notice that most believers would agree with this reason too.",
+  c:"<strong>Honest, but problematic.</strong> This is how someone thinks who believes morality is only fear of consequences (the Ring of Gyges from Lesson 1!). But the daughter does care: she is left without what belongs to her. Here a believer and a humanist would say the same thing: that is not right.",
+  d:"<strong>Virtue ethics.</strong> You ask “what kind of person do I want to be?”, like Aristotle in Lesson 6. You need no witness or judge; you are your own witness. That is autonomy at its best."
+});
+
+postaviIzbor('izbor-ruka','odg-ruka',{
+  a:"<strong>Authority.</strong> The ministry did decide so, but that is not a <em>reason</em>, only a <em>cause</em>. The same ministry once prescribed the opposite. Had the decision stayed the same, would the rule be good?",
+  b:"<strong>Man as the measure.</strong> This is the humanist reason in pure form: we look at the real well-being of real children. A rule that causes suffering and helps no one does not hold, however old it is. That is how morality changes: someone asks “who does this actually help?”",
+  c:"<strong>Fashion is not an argument.</strong> If forcing came back into fashion tomorrow, would it be fine? What is new is not automatically better, just as what is old isn’t. Ethics asks for reasons, not trends."
+});
+
+const epohe = {
+  "1200":{g:"Year 1200 · Middle Ages", n:"A monk in a monastery",
+    t:"“Because lying is a <strong>sin</strong>. God commanded: <em>You shall not bear false witness</em>. Saint Augustine taught that one must not lie even to save someone’s life. Whoever lies endangers their soul.”",
+    p:"Measure: <strong>God</strong> and his commandment."},
+  "1490":{g:"Year 1490 · Renaissance", n:"A humanist in Florence",
+    t:"“Lying is a sin, of course. But read Cicero too! Man is the only being endowed with <strong>speech and reason</strong>, and a lie corrupts precisely what makes him human. Whoever lies sinks to the level of a beast, when he could have risen.”",
+    p:"Measure: <strong>God</strong>, but also <strong>human dignity</strong>."},
+  "1785":{g:"Year 1785 · Enlightenment", n:"A philosophy professor in Königsberg (Kant)",
+    t:"“Try to imagine that <strong>everyone</strong> lies whenever it pays. Then nobody would trust anybody, and lying itself would become impossible. A rule that cannot be made a universal law is immoral. You don’t need the Bible for that; reason is enough.”",
+    p:"Measure: <strong>reason</strong> shared by all humans."},
+  "1948":{g:"Year 1948 · After the Second World War", n:"A member of the UN human rights committee",
+    t:"“We have seen where propaganda leads: lies helped declare millions of people worth less. People have a right to the <strong>truth</strong> because they have dignity. And why do they have dignity? On that we disagree in the committee, but we agree <em>that</em> they have it.”",
+    p:"Measure: <strong>human dignity</strong>, grounded in different ways."},
+  "danas":{g:"Today · 2026", n:"You",
+    t:"A lie on social media spreads faster than the truth, and a <em>deepfake</em> can put anyone’s words in anyone’s mouth. Why shouldn’t <strong>you</strong> lie? Which of the earlier answers do you find most convincing, and do you perhaps need several of them together?",
+    p:"Measure: <strong>you decide</strong>, but give your reasons."}
+};
+const vp = document.getElementById('vremeplov');
+const vpIzlaz = document.getElementById('vremeplov-izlaz');
+vp.querySelectorAll('button').forEach(b => {
+  b.addEventListener('click', () => {
+    vp.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+    b.classList.add('aktivan');
+    const e = epohe[b.dataset.k];
+    vpIzlaz.innerHTML = '<span class="godina">' + e.g + '</span><h3>' + e.n + '</h3><p>' + e.t +
+      '</p><p style="margin:0;color:var(--siva)">' + e.p + '</p>';
+  });
+});
+
+const tvrdnje = [
+  {t:"“Do not kill, because life is a gift of God and only God decides over it.”", odg:"bog",
+   obj:"The rule is grounded in God as the source of life: religious ethics."},
+  {t:"“Do not kill, because the other person wants to live just as much as you do.”", odg:"covjek",
+   obj:"The same rule, but grounded in the human being and their wish to live: humanist ethics. Notice: same conclusion, different reason."},
+  {t:"“I help the poor because Jesus commanded it in the Gospel.”", odg:"bog",
+   obj:"The reason is God’s command from a sacred text: religious ethics."},
+  {t:"“Animals can suffer, so we must not torment them needlessly.”", odg:"covjek",
+   obj:"Bentham’s argument from the capacity to suffer. No appeal to religion: secular ethics."},
+  {t:"“Good is whatever agrees with what is written in the holy book.”", odg:"bog",
+   obj:"The measure of good is revelation, i.e. a sacred text: religious ethics."},
+  {t:"“I test a rule by asking whether I would want everyone to follow it.”", odg:"covjek",
+   obj:"Kant’s universal-law test: reason as the measure, autonomy."},
+  {t:"“Every person has dignity because they are created in the image of God.”", odg:"bog",
+   obj:"Trap! It speaks of human dignity, which sounds humanist, but grounds it in God. That is Christian humanism: the measure is ultimately God."}
+];
+
+const igra = document.getElementById('igra');
+const IZBORI = [['bog','GOD AS MEASURE'],['covjek','HUMAN AS MEASURE']];
+let tocnihI = 0, odgovorenoI = 0;
+
+tvrdnje.forEach(x => {
+  const red = document.createElement('div');
+  red.className = 'tvrdnja';
+  red.innerHTML = '<div class="t">' + x.t + '</div><div class="gumbi">' +
+    IZBORI.map(p => '<button data-v="' + p[0] + '">' + p[1] + '</button>').join('') +
+    '</div><div class="povratna"></div>';
+  igra.appendChild(red);
+
+  red.querySelectorAll('.gumbi button').forEach(b => {
+    b.addEventListener('click', () => {
+      if (red.dataset.gotovo) return;
+      red.dataset.gotovo = "1";
+      b.classList.add('odabran');
+      const dobro = b.dataset.v === x.odg;
+      red.classList.add(dobro ? 'tocno' : 'netocno');
+      const p = red.querySelector('.povratna');
+      const naziv = IZBORI.find(i => i[0] === x.odg)[1];
+      p.innerHTML = (dobro ? '&#9989; Correct. ' : '&#10060; Actually it’s <strong>' + naziv + '</strong>. ') + x.obj;
+      p.classList.add('vidljiv');
+      odgovorenoI++; if (dobro) tocnihI++;
+      if (odgovorenoI === tvrdnje.length) {
+        document.getElementById('rez-igra').textContent =
+          'Score: ' + tocnihI + ' / ' + tvrdnje.length +
+          (tocnihI === tvrdnje.length ? ' — perfect!' : ' — remember: don’t look at what the rule says, but at how it is justified.');
+      }
+    });
+  });
+});
+
+const pitanja = [
+  {p:"What does theocentrism mean?",
+   o:["The human being is at the centre of the world.", "God is at the centre of the world and the measure of all.", "Belief in many gods.", "Separation of state and church."],
+   t:1,
+   obj:"Gk. theos (god) + Lat. centrum (centre). It characterised the medieval worldview."},
+
+  {p:"Who said “Man is the measure of all things”?",
+   o:["Socrates", "Protagoras", "Kant", "Erasmus of Rotterdam"],
+   t:1,
+   obj:"The Greek sophist Protagoras, 5th c. BC. In the Theaetetus Plato objected: then why not a pig?"},
+
+  {p:"Which statement about Renaissance humanists is TRUE?",
+   o:["They were all atheists.",
+      "Most were believers who saw the human being as a free and dignified creature of God.",
+      "They banned reading ancient authors.",
+      "They lived in the 20th century."],
+   t:1,
+   obj:"Renaissance humanism was mostly Christian humanism. Secular humanism developed much later."},
+
+  {p:"According to Pico della Mirandola, what distinguishes humans from all other beings?",
+   o:["Strength", "They have no fixed nature but shape themselves by free will.", "Immortality", "The ability to fly"],
+   t:1,
+   obj:"In the Oration on the Dignity of Man (1486) the human is like a chameleon: able to sink to the beasts or rise to the divine."},
+
+  {p:"Which Croatian humanist wrote Judita?",
+   o:["Ivan Gundulić", "Marko Marulić", "Marin Držić", "Faust Vrančić"],
+   t:1,
+   obj:"Marko Marulić of Split, 1501. He is considered the father of Croatian literature."},
+
+  {p:"What is autonomy in Kant’s sense?",
+   o:["Doing whatever you like.",
+      "Following a rule because someone ordered you to.",
+      "Giving yourself the moral law through your own reason.",
+      "Living alone, without other people."],
+   t:2,
+   obj:"Autonomy is not wilfulness: it is following a rule you see through reason to be right. Its opposite is heteronomy."},
+
+  {p:"On what does secular ethics ground morality?",
+   o:["On divine revelation",
+      "On reason, compassion, consequences and human dignity",
+      "On the laws of the state",
+      "On fashion and custom"],
+   t:1,
+   obj:"Secular ethics looks for reasons both believers and non-believers can accept."},
+
+  {p:"What does Maritain’s line “We agree about the rights, on condition that no one asks us why” show?",
+   o:["That human rights don’t exist.",
+      "That people of different worldviews can agree on WHAT is right while differing on WHY.",
+      "That human rights are a religious document.",
+      "That only one religion is right."],
+   t:1,
+   obj:"The 1948 Declaration deliberately names neither God nor nature as the source of rights, so that everyone could accept it."}
+];
+
+const kviz = document.getElementById('kviz-blok');
+let tocno = 0, rijeseno = 0;
+
+pitanja.forEach((q, i) => {
+  const blok = document.createElement('div');
+  blok.className = 'pitanje-blok';
+  let html = '<p class="tekst">' + (i+1) + '. ' + q.p + '</p><div class="opcije">';
+  q.o.forEach((opt, j) => { html += '<button data-j="' + j + '">' + opt + '</button>'; });
+  html += '</div><div class="objasnjenje">' + q.obj + '</div>';
+  blok.innerHTML = html;
+  kviz.appendChild(blok);
+
+  blok.querySelectorAll('.opcije button').forEach(b => {
+    b.addEventListener('click', () => {
+      if (blok.dataset.gotovo) return;
+      blok.dataset.gotovo = "1";
+      const j = Number(b.dataset.j);
+      if (j === q.t) { b.classList.add('tocno'); tocno++; }
+      else {
+        b.classList.add('netocno');
+        blok.querySelectorAll('.opcije button')[q.t].classList.add('tocno');
+      }
+      blok.querySelector('.objasnjenje').classList.add('vidljiv');
+      rijeseno++;
+      if (rijeseno === pitanja.length) {
+        let poruka;
+        if (tocno === pitanja.length) poruka = ' — excellent, Pico would be proud.';
+        else if (tocno >= 6) poruka = ' — very good.';
+        else poruka = ' — go over theocentrism vs. anthropocentrism and heteronomy vs. autonomy once more.';
+        document.getElementById('rez-kviz').textContent =
+          'Score: ' + tocno + ' / ' + pitanja.length + poruka;
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>

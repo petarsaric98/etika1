@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 13 — Čovjek kao mjera: humanizam i sekularna etika | Etika 1. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .tvrdnja .gumbi{flex-wrap:wrap}
+  .vremeplov{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+  .vremeplov button{font:inherit;cursor:pointer;background:var(--bijela);border:2px solid var(--papirus-tamni);
+    border-radius:999px;padding:8px 18px;font-weight:600;color:var(--plava)}
+  .vremeplov button:hover{border-color:var(--terakota)}
+  .vremeplov button.aktivan{background:var(--plava);border-color:var(--plava);color:#fff}
+  .vremeplov-izlaz{background:var(--bijela);border:1px solid var(--papirus-tamni);border-radius:var(--radius);
+    padding:20px 24px;box-shadow:var(--sjena);min-height:120px}
+  .vremeplov-izlaz .godina{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--terakota)}
+  .vremeplov-izlaz h3{margin:.2em 0 .5em}
+  .smjer{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin:24px 0}
+  .smjer .card{text-align:center}
+  .smjer .strelica{font-size:2rem;color:var(--terakota);text-align:center}
+  @media(max-width:620px){.smjer{grid-template-columns:1fr}.smjer .strelica{transform:rotate(90deg)}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 1. razred</a>
+    <nav>
+      <a href="#odozgo">Moral odozgo</a>
+      <a href="#renesansa">Humanizam</a>
+      <a href="#razum">Sekularna etika</a>
+      <a href="#kritika">Prigovori</a>
+      <a href="#kviz">Kviz</a>
+      <a class="jezik" href="en/lesson13.html" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 13</span>
+    <h1>Čovjek kao mjera</h1>
+    <p class="lead">Stoljećima je odgovor na pitanje „zašto je to ispravno?&ldquo; glasio: <strong>zato što je tako
+    rekao Bog</strong>. Onda su neki ljudi počeli tražiti odgovor i <em>u samome čovjeku</em>: u njegovu razumu,
+    dostojanstvu i suosjećanju. Ovo je priča o humanizmu i o etici koja se ne poziva na nebo.</p>
+    <div class="meander" aria-hidden="true"></div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ishodi učenja</span>
+    <p style="margin-bottom:0">Nakon ove lekcije trebaš moći: objasniti kako se moral utemeljuje u <strong>religijskoj
+    etici</strong>; razlikovati <strong>teocentrizam</strong> i <strong>antropocentrizam</strong>; objasniti što je
+    <strong>renesansni humanizam</strong> i navesti barem tri humanista (jednog hrvatskog); objasniti Protagorinu
+    rečenicu „čovjek je mjera svih stvari&ldquo;; razlikovati <strong>heteronomiju</strong> i <strong>autonomiju</strong>;
+    objasniti što je <strong>sekularna etika</strong>; te navesti barem dva prigovora humanizmu i odgovore na njih.</p>
+  </div>
+
+  <h2 id="uvod">1. Tko ti je rekao da je to ispravno?</h2>
+  <p>Zamisli da te mlađi brat ili sestra pita: <em>„Zašto se ne smije krasti?&ldquo;</em> Što bi odgovorio/odgovorila?
+  Prije nego što pročitaš dalje, odaberi odgovor koji ti je <strong>najbliži</strong>. Nema pogrešnog.</p>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Za početak</span>
+    <p><strong>„Zašto se ne smije krasti?&ldquo;</strong></p>
+    <div class="izbor" id="izbor-uvod">
+      <button data-k="a">Zato što je to grijeh. Bog je rekao „Ne ukradi&ldquo;.</button>
+      <button data-k="b">Zato što je zabranjeno zakonom i dobit ćeš kaznu.</button>
+      <button data-k="c">Zato što bi i tebi bilo grozno da netko ukrade tvoje.</button>
+      <button data-k="d">Zato što društvo u kojem svi kradu ne bi moglo funkcionirati.</button>
+    </div>
+    <div class="odgovor" id="odg-uvod"></div>
+  </div>
+
+  <p>Upravo si napravio/napravila nešto što filozofi zovu <strong>utemeljenje morala</strong>: pokušao/pokušala si reći
+  <em>odakle</em> dolazi pravilo i <em>zašto</em> nas obvezuje. Kroz povijest su se odgovori na to pitanje mijenjali,
+  a ova lekcija prati jednu veliku promjenu: <strong>od Boga kao mjere prema čovjeku kao mjeri</strong>.</p>
+
+  <div class="smjer">
+    <div class="card">
+      <span class="ikona">&#9729;&#65039;</span>
+      <h3 style="margin-bottom:.2em">Moral odozgo</h3>
+      <p style="margin:0">Dobro je ono što zapovijeda Bog.</p>
+    </div>
+    <div class="strelica" aria-hidden="true">&#10140;</div>
+    <div class="card">
+      <span class="ikona">&#129489;</span>
+      <h3 style="margin-bottom:.2em">Moral iz čovjeka</h3>
+      <p style="margin:0">Dobro je ono što čuva ljudsko dostojanstvo i dobrobit.</p>
+    </div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- MORAL ODOZGO -->
+  <h2 id="odozgo">2. Moral odozgo: kako su moral razumjele religije</h2>
+  <p>U većini povijesti čovječanstva moral nije bio nešto o čemu svatko odlučuje sam. Bio je <strong>dan</strong>,
+  i to od nekoga višeg: od Boga, bogova ili svetog poretka svijeta. Pravila su se urezivala u kamen, zapisivala u
+  svete knjige i prenosila s koljena na koljeno.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">&#128220;</span>
+      <h3>Zapovijed</h3>
+      <p>Mojsije prima <strong>Deset zapovijedi</strong> na gori Sinaj: „Ne ubij&ldquo;, „Ne ukradi&ldquo;, „Poštuj oca i
+      majku&ldquo;. Pravilo vrijedi jer dolazi od Boga. Židovska tradicija broji čak 613 zapovijedi, a islam poznaje
+      <strong>šerijat</strong>, Božji zakon.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">&#9878;&#65039;</span>
+      <h3>Nagrada i kazna</h3>
+      <p>Tko krši Božju zapovijed, čini <strong>grijeh</strong>. U mnogim religijama čovjeka nakon smrti čeka
+      sud: raj ili pakao. U hinduizmu i budizmu djela se vraćaju kroz <strong>karmu</strong> i ponovna rođenja.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">&#127968;</span>
+      <h3>Svatko na svom mjestu</h3>
+      <p>Srednjovjekovni čovjek zamišljao je svijet kao veliku <strong>ljestvicu bića</strong>: na vrhu Bog, pa anđeli,
+      ljudi, životinje, biljke, kamenje. Biti dobar značilo je ispuniti mjesto koje ti je dano.</p>
+    </div>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Definicija</span>
+    <h3>Teocentrizam i religijska etika</h3>
+    <p><strong>Teocentrizam</strong> (grč. <em>theos</em>, bog, i lat. <em>centrum</em>, središte) je pogled na svijet
+    u čijem je središtu <strong>Bog</strong>. Sve, pa i ljudski život, ima smisao po odnosu prema Bogu.</p>
+    <p style="margin-bottom:0"><strong>Religijska etika</strong> utemeljuje moral u Božjoj volji, objavi (svetim tekstovima)
+    i tradiciji vjerske zajednice. Na pitanje „zašto je to dobro?&ldquo; ona u konačnici odgovara: <em>jer je u skladu
+    s onim što Bog hoće</em>.</p>
+  </div>
+
+  <p>Nemoj iz ovoga zaključiti da je religijski moral bio samo strah od kazne. Religije su ljudima dale
+  <strong>zajedničke vrijednosti, smisao i zajednicu</strong>. Kršćanstvo je u središte stavilo ljubav prema Bogu i
+  bližnjemu, a iz samostana su nastale prve bolnice, sirotišta i škole. Sjeti se i <strong>zlatnog pravila</strong> iz
+  prošle lekcije: pronašli smo ga u gotovo svim religijama.</p>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Sjeti se Eutifrona</span>
+    <p style="margin-bottom:0">U 12. lekciji Sokrat je pitao: <em>„Je li nešto dobro zato što ga bogovi vole, ili ga bogovi
+    vole zato što je dobro?&ldquo;</em> Ako je istinito ovo drugo, onda dobro postoji i neovisno o zapovijedi, pa ga
+    čovjek, barem u načelu, može pronaći <strong>vlastitim razumom</strong>. Upravo tim putem krenut će humanisti.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- PROTAGORA I RENESANSA -->
+  <h2 id="renesansa">3. Čovjek staje u središte: humanizam</h2>
+
+  <div class="mit">
+    <div class="simbol">&#128207;</div>
+    <div>
+      <span class="pojam">Protagora, 5. st. pr. Kr.</span>
+      <h3>„Čovjek je mjera svih stvari&ldquo;</h3>
+      <p>Ideja nije nova. Grčki sofist <strong>Protagora</strong> tvrdio je prije gotovo 2500 godina: <em>„Čovjek je
+      mjera svih stvari: onih koje jesu, da jesu, i onih koje nisu, da nisu.&ldquo;</em> Drugim riječima, ne postoji
+      pogled „odozgo&ldquo;, nego samo ljudski pogled na svijet. O bogovima je pak rekao da ne može znati ni postoje li,
+      jer je pitanje nejasno, a ljudski život kratak.</p>
+      <p style="margin-bottom:0">Atenjani su bili zgroženi. Prema predaji, njegove su knjige javno spaljene.</p>
+    </div>
+  </div>
+
+  <p>Gotovo dvije tisuće godina kasnije, u Italiji 14. i 15. stoljeća, ljudi ponovno počinju čitati stare Grke i
+  Rimljane. Razdoblje se zove <strong>renesansa</strong> (franc. „preporod&ldquo;), a pokret učenjaka koji je
+  pokrenuo taj preporod zove se <strong>humanizam</strong>. Pogledaj video kako je sve počelo.</p>
+
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/_uq9fUmFHL0"
+      title="Video: Renesansni humanizam, podrijetlo i povijest" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TheoEngage: <em>Renaissance Humanism &ndash; The Origin &amp; History</em>. Video ne radi?
+  <a href="https://www.youtube.com/watch?v=_uq9fUmFHL0" target="_blank" rel="noopener">Otvori ga na YouTubeu</a>.
+  Video je na engleskom, a titlovi se mogu uključiti.</p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Dok gledaš</span>
+    <p style="margin-bottom:0">Zapiši <strong>tri imena</strong> koja se spominju u videu i uz svako jednu rečenicu: tko je to
+    bio? Zatim odgovori: <strong>što se u renesansi promijenilo u pogledu na čovjeka</strong> u odnosu na srednji vijek?</p>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Definicija</span>
+    <h3>Humanizam</h3>
+    <p><strong>Humanizam</strong> (lat. <em>humanus</em>, ljudski) ima dva značenja koja treba razlikovati:</p>
+    <p><strong>1. Renesansni humanizam</strong> (14.&ndash;16. st.) je kulturni i obrazovni pokret koji se vraća
+    antičkim autorima i proučava <em>studia humanitatis</em>: gramatiku, retoriku, poeziju, povijest i moralnu
+    filozofiju. U središte zanimanja stavlja <strong>čovjeka</strong>, njegovo dostojanstvo, slobodu i sposobnosti.</p>
+    <p style="margin-bottom:0"><strong>2. Suvremeni (sekularni) humanizam</strong> je životni nazor prema kojem ljudi
+    mogu živjeti smislen i moralan život <strong>bez oslanjanja na religiju</strong>, služeći se razumom, znanošću i
+    suosjećanjem. Kao temelj morala uzima <strong>ljudsko dostojanstvo i dobrobit</strong>.</p>
+  </div>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Važno, i često krivo shvaćeno</span>
+    <p style="margin-bottom:0">Renesansni humanisti gotovo su svi bili <strong>vjernici</strong>, a mnogi i svećenici.
+    Nisu odbacivali Boga, nego su govorili: Bog je čovjeku dao razum i slobodu, pa ih čovjek treba i koristiti.
+    Taj se smjer zove <strong>kršćanski humanizam</strong>. Tek će mnogo kasnije, od prosvjetiteljstva nadalje,
+    dio humanista reći da moralu Bog uopće nije potreban.</p>
+  </div>
+
+  <h3>Četiri humanista koje vrijedi upoznati</h3>
+
+  <div class="mit">
+    <div class="simbol">&#9968;&#65039;</div>
+    <div>
+      <span class="pojam">Francesco Petrarca (1304.&ndash;1374.)</span>
+      <h3>Pjesnik na vrhu planine</h3>
+      <p>Zovu ga „ocem humanizma&ldquo;. Godine 1336. popeo se na planinu Mont Ventoux, samo da vidi pogled, što je u
+      ono doba bilo neobično. Na vrhu je otvorio knjigu svetog Augustina i pročitao da ljudi putuju diviti se
+      planinama i morima, a <em>sebe same zanemaruju</em>. Zatvorio je knjigu i, kako piše, „okrenuo oči prema sebi&ldquo;.</p>
+      <p style="margin-bottom:0">To je humanizam u malome: zanimanje za svijet, ali još više za <strong>čovjekovu nutrinu</strong>.</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">&#129422;</div>
+    <div>
+      <span class="pojam">Giovanni Pico della Mirandola (1463.&ndash;1494.)</span>
+      <h3>Čovjek kameleon</h3>
+      <p>Sa samo 23 godine napisao je <em>Govor o dostojanstvu čovjeka</em> (1486.), koji zovu „manifestom renesanse&ldquo;.
+      U njemu Bog govori Adamu otprilike ovako:</p>
+      <p><em>„Nismo ti dali ni određeno mjesto, ni vlastito lice, ni posebnu zadaću, Adame. Sve ostale stvari imaju
+      svoju narav određenu zakonima. Ti ćeš, ničim sputan, svoju narav odrediti sam, prema svojoj slobodnoj volji.
+      Možeš se srozati do životinja ili se uzdići do božanskog.&ldquo;</em> (slobodni prijevod)</p>
+      <p style="margin-bottom:0">Ljestvica bića se ruši: čovjek <strong>nema unaprijed zadano mjesto</strong>. On je kao
+      kameleon, postaje ono što sam od sebe napravi. To je dar, ali i velika odgovornost.</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">&#128218;</div>
+    <div>
+      <span class="pojam">Erazmo Roterdamski (oko 1466.&ndash;1536.)</span>
+      <h3>„Knez humanista&ldquo;</h3>
+      <p style="margin-bottom:0">Nizozemski svećenik i najslavniji učenjak svoga doba. U knjizi <em>Pohvala ludosti</em>
+      (1511.) duhovito se ruga praznovjerju, pohlepnim crkvenim velikašima i ratovima koje vode kršćanski vladari.
+      Vjerovao je da obrazovanje čini ljude boljima i da je mir vrijedniji od svake pobjede.</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">&#127469;&#127479;</div>
+    <div>
+      <span class="pojam">Marko Marulić (1450.&ndash;1524.)</span>
+      <h3>Splićanin kojeg je čitala cijela Europa</h3>
+      <p>„Otac hrvatske književnosti&ldquo; napisao je 1501. <em>Juditu</em>, prvi veliki ep na hrvatskom jeziku, a njegovo
+      latinsko djelo o tome kako dobro i kreposno živjeti, <em>De institutione bene vivendi</em>, prevođeno je i čitano
+      diljem Europe. Bio je tipičan <strong>kršćanski humanist</strong>: spajao je antičku učenost i kršćansku vjeru.</p>
+      <p style="margin-bottom:0"><strong>Zanimljivost:</strong> Marulić se smatra prvim autorom koji je u naslovu djela
+      upotrijebio riječ <em>psihologija</em>.</p>
+    </div>
+  </div>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead>
+        <tr><th>&nbsp;</th><th>SREDNJI VIJEK (teocentrizam)</th><th>RENESANSA (antropocentrizam)</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Središte svijeta</th><td>Bog</td><td>Čovjek (stvoren od Boga, ali slobodan)</td></tr>
+        <tr><th>Ovozemaljski život</th><td>Prolazna priprema za vječni život</td><td>Vrijedan sam po sebi, treba ga živjeti punim plućima</td></tr>
+        <tr><th>Glavni autoritet</th><td>Sveto pismo i Crkva</td><td>Uz njih i antički autori, razum i iskustvo</td></tr>
+        <tr><th>Čovjekovo mjesto</th><td>Unaprijed određeno (staleži, ljestvica bića)</td><td>Čovjek sam oblikuje sebe (Pico)</td></tr>
+        <tr><th>Uzor u umjetnosti</th><td>Sveci, plošni likovi, zlatna pozadina</td><td>Ljudsko tijelo, perspektiva, portreti stvarnih ljudi</td></tr>
+        <tr><th>Krepost</th><td>Poniznost i poslušnost</td><td>Razvijanje svih svojih sposobnosti</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <details class="akordeon">
+    <summary>Otkud riječ „humanist&ldquo;?</summary>
+    <p style="margin-bottom:0">Talijanski studenti u 15. stoljeću zvali su učitelje klasičnih jezika i književnosti
+    <em>umanista</em>, kao što bi danas netko rekao „profa iz latinskog&ldquo;. Riječ <strong>humanizam</strong> za cijeli
+    pokret skovana je tek 1808. u Njemačkoj. Dakle, sami renesansni humanisti nisu znali da su „humanisti&ldquo; u našem
+    smislu.</p>
+  </details>
+
+  <hr class="razdjelnik">
+
+  <!-- VREMEPLOV -->
+  <h2 id="vremeplov">4. Vremeplov: isto pitanje, različiti odgovori</h2>
+  <p>Postavimo isto pitanje, <strong>„Zašto ne smijem lagati?&ldquo;</strong>, ljudima iz različitih stoljeća. Klikni
+  na godinu.</p>
+
+  <div class="vremeplov" id="vremeplov">
+    <button data-k="1200">1200.</button>
+    <button data-k="1490">1490.</button>
+    <button data-k="1785">1785.</button>
+    <button data-k="1948">1948.</button>
+    <button data-k="danas">Danas</button>
+  </div>
+  <div class="vremeplov-izlaz" id="vremeplov-izlaz">
+    <p style="margin:0;color:var(--siva)">Odaberi godinu iznad.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- PROSVJETITELJSTVO I SEKULARNA ETIKA -->
+  <h2 id="razum">5. Od humanizma do sekularne etike</h2>
+  <p>Renesansni humanisti stavili su čovjeka u središte, ali su moral i dalje utemeljivali u Bogu. Sljedeći korak
+  napravilo je <strong>prosvjetiteljstvo</strong> u 18. stoljeću: može li se moral utemeljiti <em>samo</em> na onome
+  što je svim ljudima zajedničko, bez obzira na to vjeruju li ili ne?</p>
+
+  <blockquote>
+    Prosvjetiteljstvo je izlazak čovjeka iz njegove samoskrivljene nepunoljetnosti. <em>Sapere aude!</em>
+    Imaj hrabrosti služiti se vlastitim razumom!
+    <footer>Immanuel Kant, <em>Odgovor na pitanje: Što je prosvjetiteljstvo?</em> (1784.)</footer>
+  </blockquote>
+
+  <p>„Nepunoljetan&ldquo; je, kaže Kant, onaj tko ne misli svojom glavom, nego čeka da mu drugi kažu što je dobro: knjiga,
+  svećenik, liječnik, vladar. Odrastao čovjek ima hrabrosti sam promisliti.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">&#128279;</span>
+      <h3>Heteronomija</h3>
+      <p>(grč. <em>heteros</em>, drugi, i <em>nomos</em>, zakon) <strong>Zakon mi daje netko drugi</strong>: Bog,
+      tradicija, roditelji, država. Ponašam se dobro zato što mi je tako rečeno ili zato što se bojim kazne.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">&#128273;</span>
+      <h3>Autonomija</h3>
+      <p>(grč. <em>autos</em>, sam) <strong>Zakon dajem sam sebi</strong>, i to vlastitim razumom. Ne znači „radim što
+      hoću&ldquo;, nego: pravilo slijedim zato što <em>uviđam</em> da je ispravno, a ne zato što mi je naređeno.</p>
+    </div>
+  </div>
+
+  <p>Kant je i sam bio vjernik, ali je smatrao da moral mora vrijediti <strong>za svako razumno biće</strong>. Zato
+  je predložio test: <em>postupaj samo prema onom pravilu za koje možeš htjeti da postane opći zakon</em>. I dodao:
+  <em>prema čovjeku se nikad ne odnosi samo kao prema sredstvu, nego uvijek i kao prema svrsi</em>. Čovjek, dakle,
+  ima <strong>dostojanstvo</strong>, a ne cijenu.</p>
+
+  <p>Drugi su filozofi išli drugim putem. Škotski filozof <strong>David Hume</strong> tvrdio je da moral izvire iz
+  <strong>osjećaja</strong>, osobito iz suosjećanja s drugima. Englez <strong>Jeremy Bentham</strong> rekao je da je
+  dobro ono što donosi najviše sreće i najmanje patnje. O životinjama je napisao: <em>„Pitanje nije mogu li misliti,
+  ni mogu li govoriti, nego mogu li patiti?&ldquo;</em></p>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Definicija</span>
+    <h3>Sekularna etika</h3>
+    <p style="margin-bottom:0"><strong>Sekularna etika</strong> (lat. <em>saeculum</em>, svijet, vijek) je etika koja moral
+    utemeljuje <strong>bez pozivanja na religiju</strong>, na onome do čega mogu doći svi ljudi bez obzira na vjeru:
+    na <strong>razumu</strong>, <strong>suosjećanju (empatiji)</strong>, <strong>posljedicama</strong> naših djela i
+    <strong>ljudskom dostojanstvu</strong>. Sekularna etika nije nužno <em>protiv</em> religije. Ona samo traži razloge
+    koje može prihvatiti i vjernik i nevjernik.</p>
+  </div>
+
+  <h3>Velika proba: Opća deklaracija o ljudskim pravima</h3>
+  <p>Nakon strahota Drugoga svjetskog rata, Ujedinjeni narodi su 1948. trebali napisati prava koja vrijede za
+  <strong>sve</strong> ljude: kršćane, muslimane, Židove, hinduiste, budiste, konfucijance i ateiste. U odboru su
+  sjedili, među ostalima, Amerikanka Eleanor Roosevelt, Libanonac i pravoslavni kršćanin Charles Malik, Kinez
+  i konfucijanac P. C. Chang i francuski Židov René Cassin.</p>
+
+  <blockquote>
+    Sva ljudska bića rađaju se slobodna i jednaka u dostojanstvu i pravima. Ona su obdarena razumom i sviješću
+    pa jedna prema drugima trebaju postupati u duhu bratstva.
+    <footer>Opća deklaracija o ljudskim pravima, članak 1. (1948.)</footer>
+  </blockquote>
+
+  <p>Primijeti: u članku nema ni Boga ni prirode kao izvora prava, i to <strong>namjerno</strong>. Tako ga je mogao
+  prihvatiti svatko, a svaki čitatelj može sam dodati vlastiti razlog <em>zašto</em> je to istina.</p>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Najpoznatija dosjetka o ljudskim pravima</span>
+    <p style="margin-bottom:0">Katolički filozof <strong>Jacques Maritain</strong> sudjelovao je u UNESCO-ovoj raspravi o
+    ljudskim pravima i opisao kako su se predstavnici potpuno suprotnih nazora složili oko popisa prava. Na pitanje kako
+    je to moguće odgovorio je: <em>„Da, slažemo se oko prava, ali pod uvjetom da nas nitko ne pita zašto.&ldquo;</em>
+    Vjernik i humanist mogu se složiti <strong>što</strong> je ispravno, a razlikovati se u tome <strong>zašto</strong>.</p>
+  </div>
+
+  <h3>Suvremeni humanizam</h3>
+  <p>Danas postoje udruge humanista diljem svijeta, okupljene u <strong>Humanists International</strong>. Njihova
+  <strong>Amsterdamska deklaracija</strong> (prvi put 1952., obnovljena 2002. i 2022.) opisuje humanizam otprilike ovako:</p>
+
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    <div class="card"><span class="ikona">&#129504;</span><h3>Razum</h3><p style="margin:0">Svijet razumijemo znanošću i
+    kritičkim mišljenjem, a ne objavom.</p></div>
+    <div class="card"><span class="ikona">&#10084;&#65039;</span><h3>Suosjećanje</h3><p style="margin:0">Moral izvire iz
+    ljudske naravi: brige za druge, empatije, dobrobiti svih bića koja mogu patiti.</p></div>
+    <div class="card"><span class="ikona">&#9878;&#65039;</span><h3>Dostojanstvo</h3><p style="margin:0">Svaki čovjek ima
+    vrijednost i prava, bez obzira na vjeru, spol, porijeklo ili mišljenje.</p></div>
+    <div class="card"><span class="ikona">&#127793;</span><h3>Odgovornost</h3><p style="margin:0">Ovo je jedini život koji
+    sigurno imamo, pa smisao ne čekamo, nego ga gradimo sami i zajedno s drugima.</p></div>
+  </div>
+
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead>
+        <tr><th>&nbsp;</th><th>RELIGIJSKA ETIKA</th><th>SEKULARNA (HUMANISTIČKA) ETIKA</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Izvor morala</th><td>Božja volja, objava, tradicija</td><td>Razum, suosjećanje, ljudsko iskustvo</td></tr>
+        <tr><th>Mjera ispravnog</th><td>Bog</td><td>Čovjek: njegovo dostojanstvo i dobrobit</td></tr>
+        <tr><th>Gdje su pravila zapisana</th><td>Sveti tekstovi (Biblija, Kuran, Tora&hellip;)</td><td>Nigdje konačno: ispituju se u raspravi i mogu se popravljati</td></tr>
+        <tr><th>Zašto biti dobar?</th><td>Iz ljubavi prema Bogu i bližnjemu; zbog spasenja</td><td>Jer drugi ljudi mogu patiti i biti sretni kao i ja</td></tr>
+        <tr><th>Odnos prema autoritetu</th><td>Povjerenje u Božju riječ i zajednicu vjernika</td><td>Autonomija: „misli svojom glavom&ldquo;</td></tr>
+        <tr><th>Snaga</th><td>Čvrsto uporište, zajednica, nada, jasna pravila</td><td>Razlozi koje mogu prihvatiti svi; otvorenost promjeni</td></tr>
+        <tr><th>Slabost (po kritičarima)</th><td>Pravila se teško mijenjaju; što s onima koji ne vjeruju?</td><td>Tko odlučuje što je dobrobit? Opasnost relativizma</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Vježba: tko je mjera?</h3>
+  <p>Za svaku izjavu odredi utemeljuje li moral <strong>u Bogu</strong> (religijska etika) ili <strong>u čovjeku</strong>
+  (humanistička, sekularna etika).</p>
+  <div class="sort-igra" id="igra"></div>
+  <p class="rezultat" id="rez-igra"></p>
+
+  <hr class="razdjelnik">
+
+  <!-- KRITIKA -->
+  <h2 id="kritika">6. Ali&hellip; koji čovjek? Prigovori humanizmu</h2>
+  <p>Ozbiljna etika ne voli ideje bez prigovora. Rečenica „čovjek je mjera&ldquo; zvuči lijepo, ali skriva teška
+  pitanja. Otvori svaki prigovor i pročitaj kako bi humanist odgovorio.</p>
+
+  <details class="akordeon">
+    <summary>1. „Zašto onda ne svinja?&ldquo; (Platon)</summary>
+    <p>U Platonovu dijalogu <em>Teetet</em> Sokrat se šali s Protagorom: ako je svatko mjera onoga što mu se čini
+    istinitim, zašto ne bismo rekli da je <strong>svinja</strong> ili <strong>pavijan</strong> mjera svih stvari? Ako je
+    svatko mjera, nitko nije u krivu, pa onda ni oni koji kažu da Protagora nije u pravu.</p>
+    <p style="margin-bottom:0"><strong>Humanistov odgovor:</strong> „Čovjek kao mjera&ldquo; ne znači „ja kao mjera&ldquo;.
+    Mjera nije moj trenutni osjećaj, nego <em>ono što je zajedničko svim ljudima</em>: sposobnost patnje, potreba za
+    slobodom, dostojanstvo. O tome možemo raspravljati i biti u krivu.</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>2. „Ako Boga nema, sve je dopušteno&ldquo; (Dostojevski)</summary>
+    <p>Ova se misao pripisuje Ivanu, liku iz romana <em>Braća Karamazovi</em> ruskog pisca <strong>Fjodora Dostojevskog</strong>.
+    Bez vrhovnog suca, tvrdi on, ne postoji ništa što bi nas zaista obvezivalo, pa onda ni na zločin nema konačnog odgovora.</p>
+    <p style="margin-bottom:0"><strong>Humanistov odgovor:</strong> Patnja boli jednako, vjerovao netko u Boga ili ne. Ako mi
+    je stalo do drugih samo zato što se bojim kazne, je li to uopće moralnost? Sjeti se Gigova prstena iz 1. lekcije:
+    pravo pitanje je bi li čovjek bio dobar i kad ga <em>nitko</em> ne vidi.</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>3. „I diktatori su govorili o novom čovjeku&ldquo;</summary>
+    <p>U 20. stoljeću totalitarni režimi obećavali su raj na zemlji i stvaranje „novog čovjeka&ldquo;, a pritom ubili
+    milijune ljudi. Neki kritičari kažu: kad čovjek sam sebe postavi na mjesto Boga, nema nikoga tko bi ga zaustavio.</p>
+    <p style="margin-bottom:0"><strong>Humanistov odgovor:</strong> Upravo zato humanizam inzistira na <em>dostojanstvu
+    svakog pojedinca</em> i na ljudskim pravima koja vrijede i protiv države. Režim koji žrtvuje ljude za ideju nije
+    humanistički, nego je izdao humanizam. Kritika je ipak važna jer podsjeća da i razum može biti zloupotrijebljen.</p>
+  </details>
+
+  <details class="akordeon">
+    <summary>4. „Religije su to već rekle&ldquo; (kršćanski humanizam)</summary>
+    <p>Mnogi vjernici kažu: ideja o neprocjenjivoj vrijednosti svakog čovjeka nije nastala protiv religije, nego iz nje.
+    U Bibliji je čovjek stvoren „na sliku Božju&ldquo;, pa ima dostojanstvo koje mu nitko ne može oduzeti. Pico i
+    Marulić bili su vjernici.</p>
+    <p style="margin-bottom:0"><strong>Odgovor:</strong> Ovdje i nema pravog sukoba. Religijska i sekularna etika često dolaze
+    do <strong>istih zaključaka</strong> različitim putevima. Upravo je to pokazala Opća deklaracija iz 1948.: složili su
+    se oko „što&ldquo;, a razlikovali u „zašto&ldquo;.</p>
+  </details>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema: obećanje na otoku</span>
+    <p>Nakon brodoloma s prijateljem si na pustom otoku. On umire i moli te: „Obećaj mi da ćeš moju ušteđevinu dati
+    mojoj kćeri.&ldquo; Obećaš. Spašen si, i nitko na svijetu ne zna za to obećanje. Ušteđevina bi tebi itekako
+    dobro došla.</p>
+    <p><strong>Zašto bi održao/održala obećanje?</strong></p>
+    <div class="izbor" id="izbor-otok">
+      <button data-k="a">Bog vidi sve, pa i ono što ljudi ne vide.</button>
+      <button data-k="b">Zbog kćeri: ona je stvarna osoba kojoj taj novac pripada.</button>
+      <button data-k="c">Ne bih ga održao/održala. Nitko ne zna, a mrtvima je svejedno.</button>
+      <button data-k="d">Zbog sebe: ne želim biti netko tko izda prijatelja.</button>
+    </div>
+    <div class="odgovor" id="odg-otok"></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema: pravilo koje se „uvijek tako radilo&ldquo;</span>
+    <p>Do sredine 20. stoljeća u mnogim su školama, i kod nas, <strong>ljevoruku djecu prisiljavali da pišu desnom
+    rukom</strong>. Ljevorukost se smatrala manom, a ponegdje i nečim „zlokobnim&ldquo; (lat. <em>sinister</em> znači i
+    „lijevi&ldquo; i „zlokoban&ldquo;). Što je najbolji razlog da se to pravilo ukine?</p>
+    <div class="izbor" id="izbor-ruka">
+      <button data-k="a">Tako je odlučilo ministarstvo.</button>
+      <button data-k="b">Pravilo djeci nanosi patnju, a nikome ne koristi.</button>
+      <button data-k="c">Danas je to jednostavno moderno.</button>
+    </div>
+    <div class="odgovor" id="odg-ruka"></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <!-- PREGLED -->
+  <h2 id="pregled">7. Pregled pojmova</h2>
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead>
+        <tr><th>Pojam</th><th>Ukratko</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>Teocentrizam</th><td>Bog je središte svijeta i mjera svega</td></tr>
+        <tr><th>Antropocentrizam</th><td>Čovjek je središte zanimanja i mjera vrijednosti</td></tr>
+        <tr><th>Religijska etika</th><td>Moral utemeljen u Božjoj volji, objavi i tradiciji</td></tr>
+        <tr><th>Renesansni humanizam</th><td>Pokret 14.&ndash;16. st.: povratak antici, dostojanstvo i sloboda čovjeka</td></tr>
+        <tr><th>Sekularni humanizam</th><td>Smislen i moralan život bez religije, na temelju razuma i suosjećanja</td></tr>
+        <tr><th>Heteronomija</th><td>Moralni zakon mi daje netko drugi</td></tr>
+        <tr><th>Autonomija</th><td>Moralni zakon dajem sam sebi, vlastitim razumom</td></tr>
+        <tr><th>Sekularna etika</th><td>Etika s razlozima koje mogu prihvatiti i vjernici i nevjernici</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <blockquote>
+    Srednji vijek pitao je: „Što Bog hoće od čovjeka?&ldquo; Humanizam je dodao pitanje: „Što je čovjek i što može
+    postati?&ldquo; Sekularna etika pita: „Koje razloge možemo zajedno prihvatiti, bez obzira na to u što vjerujemo?&ldquo;
+  </blockquote>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kviz">8. Provjeri se</h2>
+  <p>Odgovori bez listanja gore. Klik na odgovor odmah pokazuje objašnjenje.</p>
+
+  <div class="kviz" id="kviz-blok"></div>
+  <p class="rezultat" id="rez-kviz"></p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Zadaci za kraj</span>
+    <h3>Odaberi jedan</h3>
+    <p><strong>1. Govor o dostojanstvu, verzija 2.0.</strong> Pico je napisao svoj <em>Govor</em> s 23 godine. Napiši
+    svoj kratki govor (8&ndash;10 rečenica) o tome što čovjeka čini vrijednim. Na što bi ti stavio/stavila naglasak:
+    razum, slobodu, ljubav, stvaralaštvo, nešto četvrto?</p>
+    <p><strong>2. Pravilo pod povećalom.</strong> Odaberi jedno pravilo koje poštuješ (kod kuće, u školi, u vjeri, u
+    društvu). Obrazloži ga jednom <em>religijski</em> (ako ga netko tako obrazlaže) i jednom <em>sekularno</em>.
+    Dolaze li oba obrazloženja do istog zaključka?</p>
+    <p style="margin-bottom:0"><strong>3. Protagora ili Platon?</strong> U 8&ndash;10 rečenica odgovori: je li čovjek mjera
+    svih stvari? Ako jest, kako izbjeći zaključak da je svatko u pravu? Ako nije, što je onda mjera?</p>
+  </div>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 13 &middot; Etika, 1. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+/* ---- izbori s komentarom ---- */
+function postaviIzbor(idIzbor, idOdgovor, tekstovi){
+  const blok = document.getElementById(idIzbor);
+  const izlaz = document.getElementById(idOdgovor);
+  blok.querySelectorAll('button').forEach(b => {
+    b.addEventListener('click', () => {
+      blok.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+      b.classList.add('aktivan');
+      izlaz.innerHTML = tekstovi[b.dataset.k];
+      izlaz.classList.add('vidljiv');
+    });
+  });
+}
+
+postaviIzbor('izbor-uvod','odg-uvod',{
+  a:"<strong>Moral odozgo.</strong> Pravilo vrijedi jer ga je dao Bog. Tako je moral stoljećima utemeljivala većina ljudi, i tako ga i danas utemeljuju mnogi vjernici. U ovoj lekciji to zovemo <em>religijska etika</em>.",
+  b:"<strong>Strah od kazne.</strong> Tako razmišljaju mala djeca, ali i mnogi odrasli. Ali zakon nije isto što i moral (sjeti se uvoda u predmet): bi li krađa bila u redu da je nitko ne može otkriti? Ako tvoj odgovor glasi „ne&ldquo;, onda razlog mora biti negdje drugdje.",
+  c:"<strong>Empatija i zlatno pravilo.</strong> Stavljaš se na mjesto drugoga. Ovaj odgovor ne treba ni Boga ni policiju, nego samo ljudsku sposobnost da osjećamo s drugima. Na tome gradi velik dio <em>humanističke</em> etike.",
+  d:"<strong>Razum i posljedice.</strong> Promisliš što bi se dogodilo da svi tako rade. To je gotovo točno Kantov test i misao utilitarista. To je <em>sekularna etika</em> u čistom obliku: razlog koji može prihvatiti svatko, vjernik ili ne."
+});
+
+postaviIzbor('izbor-otok','odg-otok',{
+  a:"<strong>Religijski odgovor.</strong> Za vjernika nema situacije u kojoj „nitko ne vidi&ldquo;. Obećanje je dano i pred Bogom. To je snaga religijske etike: obvezuje i kad nema svjedoka. Humanist bi samo pitao: bi li obećanje vrijedilo i da Boga nema? Ako vjernik kaže „da, zbog kćeri&ldquo;, ova se dva odgovora susreću.",
+  b:"<strong>Humanistički odgovor.</strong> Mjera je stvaran čovjek kojem će se nanijeti nepravda: kći ima pravo na očevu ostavštinu, znala ona za obećanje ili ne. Primijeti da bi se i većina vjernika složila s ovim razlogom.",
+  c:"<strong>Iskreno, ali problematično.</strong> Ovako bi razmišljao onaj tko misli da je moral samo strah od posljedica (Gigov prsten iz 1. lekcije!). Ali kćeri nije svejedno: ostala je bez onoga što joj pripada. I vjernik i humanist ovdje bi rekli isto: to nije u redu.",
+  d:"<strong>Etika vrline.</strong> Pitaš „kakav/kakva želim biti?&ldquo;, kao Aristotel u 6. lekciji. Ne treba ti ni svjedok ni sudac, ti si sam/sama sebi svjedok. To je autonomija u najboljem smislu."
+});
+
+postaviIzbor('izbor-ruka','odg-ruka',{
+  a:"<strong>Autoritet.</strong> Ministarstvo je to stvarno odlučilo, ali to nije <em>razlog</em>, nego samo <em>uzrok</em>. Isto ministarstvo je nekoć propisalo suprotno. Da je odluka ostala ista, bi li pravilo bilo dobro?",
+  b:"<strong>Čovjek kao mjera.</strong> Ovo je humanistički razlog u čistom obliku: gledamo stvarnu dobrobit stvarne djece. Pravilo koje nanosi patnju i nikome ne koristi ne vrijedi, koliko god bilo staro. Tako se mijenja moral: netko pita „komu ovo zapravo pomaže?&ldquo;",
+  c:"<strong>Moda nije argument.</strong> Da se sutra vrati moda prisiljavanja, bi li to bilo u redu? Ono što je novo nije automatski bolje, kao ni ono što je staro. Etika traži razloge, a ne trendove."
+});
+
+/* ---- vremeplov ---- */
+const epohe = {
+  "1200":{g:"Godina 1200. · Srednji vijek", n:"Redovnik u samostanu",
+    t:"„Zato što je laž <strong>grijeh</strong>. Bog je zapovjedio: <em>Ne reci lažna svjedočanstva</em>. Sveti Augustin je učio da se ne smije lagati ni da bi se nekome spasio život. Tko laže, ugrožava svoju dušu.&ldquo;",
+    p:"Mjera: <strong>Bog</strong> i njegova zapovijed."},
+  "1490":{g:"Godina 1490. · Renesansa", n:"Humanist u Firenci",
+    t:"„Laž je grijeh, naravno. Ali pročitaj i Cicerona! Čovjek je jedino biće obdareno <strong>govorom i razumom</strong>, a laž kvari upravo ono što ga čini čovjekom. Tko laže, srozava se do životinje, a mogao se uzdići.&ldquo;",
+    p:"Mjera: <strong>Bog</strong>, ali i <strong>dostojanstvo čovjeka</strong>."},
+  "1785":{g:"Godina 1785. · Prosvjetiteljstvo", n:"Profesor filozofije u Königsbergu (Kant)",
+    t:"„Pokušaj zamisliti da <strong>svi</strong> lažu kad im se isplati. Onda nitko nikome ne bi vjerovao, pa ni laž više ne bi bila moguća. Pravilo koje se ne može učiniti općim zakonom, nemoralno je. Za to ti ne treba Biblija, dovoljan ti je razum.&ldquo;",
+    p:"Mjera: <strong>razum</strong> koji je zajednički svim ljudima."},
+  "1948":{g:"Godina 1948. · Nakon Drugog svjetskog rata", n:"Član odbora za ljudska prava UN-a",
+    t:"„Vidjeli smo kamo vodi propaganda: laži su pomogle da se milijuni ljudi proglase manje vrijednima. Ljudi imaju pravo na <strong>istinu</strong> jer imaju dostojanstvo. A zašto imaju dostojanstvo? Tu se u odboru ne slažemo, ali se slažemo <em>da</em> ga imaju.&ldquo;",
+    p:"Mjera: <strong>ljudsko dostojanstvo</strong>, utemeljeno na različite načine."},
+  "danas":{g:"Danas · 2026.", n:"Ti",
+    t:"Laž na društvenim mrežama proširi se brže od istine, a <em>deepfake</em> može staviti tuđe riječi u bilo čija usta. Zašto <strong>ti</strong> ne bi smio/smjela lagati? Koji ti je od prethodnih odgovora najuvjerljiviji, i treba li ti možda nekoliko njih zajedno?",
+    p:"Mjera: <strong>odluči sam/sama</strong>, ali obrazloži."}
+};
+const vp = document.getElementById('vremeplov');
+const vpIzlaz = document.getElementById('vremeplov-izlaz');
+vp.querySelectorAll('button').forEach(b => {
+  b.addEventListener('click', () => {
+    vp.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+    b.classList.add('aktivan');
+    const e = epohe[b.dataset.k];
+    vpIzlaz.innerHTML = '<span class="godina">' + e.g + '</span><h3>' + e.n + '</h3><p>' + e.t +
+      '</p><p style="margin:0;color:var(--siva)">' + e.p + '</p>';
+  });
+});
+
+/* ---- vježba: tko je mjera ---- */
+const tvrdnje = [
+  {t:"„Ne ubij, jer život je dar Božji i samo Bog o njemu odlučuje.&ldquo;", odg:"bog",
+   obj:"Pravilo se utemeljuje u Bogu kao izvoru života: religijska etika."},
+  {t:"„Ne ubij, jer drugi čovjek želi živjeti jednako kao i ti.&ldquo;", odg:"covjek",
+   obj:"Isto pravilo, ali utemeljeno u čovjeku i njegovoj želji za životom: humanistička etika. Primijeti: isti zaključak, drugi razlog."},
+  {t:"„Pomažem siromašnima jer je to Isus zapovjedio u Evanđelju.&ldquo;", odg:"bog",
+   obj:"Razlog je Božja zapovijed iz svetog teksta: religijska etika."},
+  {t:"„Životinje mogu patiti, zato ih ne smijemo bespotrebno mučiti.&ldquo;", odg:"covjek",
+   obj:"Benthamov argument iz sposobnosti patnje. Ne poziva se na religiju: sekularna etika."},
+  {t:"„Dobro je ono što je u skladu s onim što piše u svetoj knjizi.&ldquo;", odg:"bog",
+   obj:"Mjera dobrog je objava, odnosno sveti tekst: religijska etika."},
+  {t:"„Pravilo provjeravam tako da se pitam bih li htio da ga se svi drže.&ldquo;", odg:"covjek",
+   obj:"Kantov test općeg zakona: razum kao mjera, autonomija."},
+  {t:"„Svaki čovjek ima dostojanstvo jer je stvoren na sliku Božju.&ldquo;", odg:"bog",
+   obj:"Zamka! Govori o ljudskom dostojanstvu, što zvuči humanistički, ali ga utemeljuje u Bogu. To je kršćanski humanizam: mjera je u konačnici Bog."}
+];
+
+const igra = document.getElementById('igra');
+const IZBORI = [['bog','BOG KAO MJERA'],['covjek','ČOVJEK KAO MJERA']];
+let tocnihI = 0, odgovorenoI = 0;
+
+tvrdnje.forEach(x => {
+  const red = document.createElement('div');
+  red.className = 'tvrdnja';
+  red.innerHTML = '<div class="t">' + x.t + '</div><div class="gumbi">' +
+    IZBORI.map(p => '<button data-v="' + p[0] + '">' + p[1] + '</button>').join('') +
+    '</div><div class="povratna"></div>';
+  igra.appendChild(red);
+
+  red.querySelectorAll('.gumbi button').forEach(b => {
+    b.addEventListener('click', () => {
+      if (red.dataset.gotovo) return;
+      red.dataset.gotovo = "1";
+      b.classList.add('odabran');
+      const dobro = b.dataset.v === x.odg;
+      red.classList.add(dobro ? 'tocno' : 'netocno');
+      const p = red.querySelector('.povratna');
+      const naziv = IZBORI.find(i => i[0] === x.odg)[1];
+      p.innerHTML = (dobro ? '&#9989; Točno. ' : '&#10060; Zapravo je <strong>' + naziv + '</strong>. ') + x.obj;
+      p.classList.add('vidljiv');
+      odgovorenoI++; if (dobro) tocnihI++;
+      if (odgovorenoI === tvrdnje.length) {
+        document.getElementById('rez-igra').textContent =
+          'Rezultat: ' + tocnihI + ' / ' + tvrdnje.length +
+          (tocnihI === tvrdnje.length ? ' — savršeno!' : ' — zapamti: ne gledaj što pravilo kaže, nego čime ga obrazlaže.');
+      }
+    });
+  });
+});
+
+/* ---- kviz ---- */
+const pitanja = [
+  {p:"Što znači teocentrizam?",
+   o:["Čovjek je u središtu svijeta.", "Bog je u središtu svijeta i mjera svega.", "Vjerovanje u više bogova.", "Odvojenost države i crkve."],
+   t:1,
+   obj:"Grč. theos (bog) + lat. centrum (središte). Bio je obilježje srednjovjekovnog pogleda na svijet."},
+
+  {p:"Tko je rekao „Čovjek je mjera svih stvari&ldquo;?",
+   o:["Sokrat", "Protagora", "Kant", "Erazmo Roterdamski"],
+   t:1,
+   obj:"Grčki sofist Protagora, u 5. st. pr. Kr. Platon mu je u Teetetu prigovorio: zašto onda ne svinja?"},
+
+  {p:"Koja je tvrdnja o renesansnim humanistima TOČNA?",
+   o:["Svi su bili ateisti.",
+      "Većinom su bili vjernici koji su čovjeka smatrali slobodnim i dostojanstvenim Božjim stvorenjem.",
+      "Zabranjivali su čitanje antičkih autora.",
+      "Živjeli su u 20. stoljeću."],
+   t:1,
+   obj:"Renesansni humanizam bio je većinom kršćanski humanizam. Sekularni humanizam razvio se mnogo kasnije."},
+
+  {p:"Što, prema Picu della Mirandoli, čovjeka razlikuje od svih ostalih bića?",
+   o:["Snaga", "Nema unaprijed određenu narav, nego sam sebe oblikuje slobodnom voljom.", "Besmrtnost", "Sposobnost letenja"],
+   t:1,
+   obj:"U Govoru o dostojanstvu čovjeka (1486.) čovjek je poput kameleona: može se srozati do životinja ili uzdići do božanskog."},
+
+  {p:"Koji je hrvatski humanist napisao Juditu?",
+   o:["Ivan Gundulić", "Marko Marulić", "Marin Držić", "Faust Vrančić"],
+   t:1,
+   obj:"Marko Marulić iz Splita, 1501. Smatra se ocem hrvatske književnosti."},
+
+  {p:"Što je autonomija u Kantovom smislu?",
+   o:["Raditi što god hoćeš.",
+      "Slijediti pravilo zato što ti ga je netko naredio.",
+      "Davati sam sebi moralni zakon vlastitim razumom.",
+      "Živjeti sam, bez drugih ljudi."],
+   t:2,
+   obj:"Autonomija nije samovolja: to je slijeđenje pravila koje razumom uviđaš kao ispravno. Suprotno je heteronomija."},
+
+  {p:"Na čemu sekularna etika utemeljuje moral?",
+   o:["Na Božjoj objavi",
+      "Na razumu, suosjećanju, posljedicama i ljudskom dostojanstvu",
+      "Na zakonima države",
+      "Na modi i običajima"],
+   t:1,
+   obj:"Sekularna etika traži razloge koje mogu prihvatiti i vjernici i nevjernici."},
+
+  {p:"Što pokazuje Maritainova rečenica „Slažemo se oko prava, ali pod uvjetom da nas nitko ne pita zašto&ldquo;?",
+   o:["Da ljudska prava ne postoje.",
+      "Da se ljudi različitih nazora mogu složiti oko toga ŠTO je ispravno, iako se razlikuju u tome ZAŠTO.",
+      "Da su ljudska prava religijski dokument.",
+      "Da je samo jedna religija u pravu."],
+   t:1,
+   obj:"Opća deklaracija iz 1948. namjerno ne navodi Boga ni prirodu kao izvor prava, kako bi je mogli prihvatiti svi."}
+];
+
+const kviz = document.getElementById('kviz-blok');
+let tocno = 0, rijeseno = 0;
+
+pitanja.forEach((q, i) => {
+  const blok = document.createElement('div');
+  blok.className = 'pitanje-blok';
+  let html = '<p class="tekst">' + (i+1) + '. ' + q.p + '</p><div class="opcije">';
+  q.o.forEach((opt, j) => { html += '<button data-j="' + j + '">' + opt + '</button>'; });
+  html += '</div><div class="objasnjenje">' + q.obj + '</div>';
+  blok.innerHTML = html;
+  kviz.appendChild(blok);
+
+  blok.querySelectorAll('.opcije button').forEach(b => {
+    b.addEventListener('click', () => {
+      if (blok.dataset.gotovo) return;
+      blok.dataset.gotovo = "1";
+      const j = Number(b.dataset.j);
+      if (j === q.t) { b.classList.add('tocno'); tocno++; }
+      else {
+        b.classList.add('netocno');
+        blok.querySelectorAll('.opcije button')[q.t].classList.add('tocno');
+      }
+      blok.querySelector('.objasnjenje').classList.add('vidljiv');
+      rijeseno++;
+      if (rijeseno === pitanja.length) {
+        let poruka;
+        if (tocno === pitanja.length) poruka = ' — izvrsno, i Pico bi bio ponosan.';
+        else if (tocno >= 6) poruka = ' — vrlo dobro.';
+        else poruka = ' — prođi još jednom kroz razliku između teocentrizma i antropocentrizma te heteronomije i autonomije.';
+        document.getElementById('rez-kviz').textContent =
+          'Rezultat: ' + tocno + ' / ' + pitanja.length + poruka;
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
