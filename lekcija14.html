@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 14 — Tko koga bira? | Etika 1. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .feed-wrap{display:grid;gap:20px;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}
+  @media(max-width:760px){.feed-wrap{grid-template-columns:1fr}}
+  .mobitel{background:#1d1b18;border-radius:28px;padding:14px;box-shadow:var(--sjena);max-width:400px;width:100%;margin:0 auto}
+  .ekran{background:var(--bijela);border-radius:18px;min-height:380px;padding:16px;display:flex;flex-direction:column}
+  .ekran .traka-gore{display:flex;justify-content:space-between;font-size:.78rem;color:var(--siva);margin-bottom:12px}
+  .objava{flex:1;display:flex;flex-direction:column;animation:pojavi .25s ease}
+  .objava .autor{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.92rem}
+  .objava .avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--papirus-tamni);font-size:1.1rem}
+  .objava .slika{margin:12px 0;border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;font-size:4.2rem;
+    background:linear-gradient(135deg,var(--papirus-tamni),#fff)}
+  .objava .tekst{font-size:.95rem;margin:0 0 12px}
+  .objava .oznaka{font-size:.72rem;color:var(--siva)}
+  .akcije{display:flex;gap:10px;margin-top:auto}
+  .akcije button{flex:1;font:inherit;font-weight:600;cursor:pointer;border-radius:999px;padding:10px 12px;border:2px solid var(--papirus-tamni);background:var(--papirus)}
+  .akcije button.lajk:hover{border-color:var(--terakota);color:var(--terakota)}
+  .akcije button.dalje:hover{border-color:var(--plava-svijetla)}
+  .profil{background:var(--bijela);border:1px solid var(--papirus-tamni);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--sjena)}
+  .profil h3{margin-top:0}
+  .red-kat{display:grid;grid-template-columns:8.5rem 1fr 2.8rem;gap:8px;align-items:center;font-size:.85rem;margin:6px 0}
+  .red-kat .t{height:9px;border-radius:999px;background:var(--papirus-tamni);overflow:hidden}
+  .red-kat .t span{display:block;height:100%;background:var(--plava-svijetla);border-radius:999px;transition:width .35s ease}
+  .red-kat .t span.vrh{background:var(--terakota)}
+  .red-kat .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--siva)}
+  .sazetak{margin-top:16px;padding:16px 18px;border-radius:12px;background:var(--plava);color:#fff}
+  .sazetak strong{color:#f3d58a}
+  .sazetak button{margin-top:12px}
+  .zrcalo{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;counter-reset:z}
+  .zrcalo .card{position:relative;padding-top:42px}
+  .zrcalo .card::before{counter-increment:z;content:counter(z);position:absolute;top:14px;left:22px;width:26px;height:26px;border-radius:50%;
+    background:var(--zlatna);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.85rem}
+  .upitnik .stavka{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--papirus-tamni);flex-wrap:wrap}
+  .upitnik .stavka:last-of-type{border-bottom:none}
+  .upitnik .stavka span{flex:1 1 260px}
+  .upitnik .dn{display:flex;gap:6px}
+  .upitnik .dn button{font:inherit;cursor:pointer;border:2px solid var(--papirus-tamni);background:var(--papirus);border-radius:999px;padding:5px 14px;font-size:.88rem}
+  .upitnik .dn button.on{border-color:var(--plava);background:var(--plava);color:#fff}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 1. razred</a>
+    <nav>
+      <a href="#feed">Simulator</a>
+      <a href="#zrcalo">Zrcalo</a>
+      <a href="#usporedba">Usporedba</a>
+      <a href="#autonomija">Tko bira?</a>
+      <a href="#dileme">Dileme</a>
+      <a href="#kviz">Kviz</a>
+      <a class="jezik" href="en/index.html" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 14</span>
+    <h1>Tko koga bira?</h1>
+    <p class="lead">Misliš da ti biraš što gledaš na mobitelu. Ali svakim lajkom i svakim zadržavanjem na objavi
+    algoritam uči <strong>tko si</strong>, a zatim ti pokazuje svijet po toj mjeri. Danas ćemo provjeriti: gradiš li
+    svoj identitet ti, ili ga netko gradi umjesto tebe?</p>
+    <div class="meander" aria-hidden="true"></div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Za profesora na zamjeni · 45 minuta</span>
+    <h3>Sat koji se vodi sam</h3>
+    <p>Ne treba prethodno znanje. Potreban je projektor, a dobro je ako učenici mogu otvoriti stranicu na mobitelu.</p>
+    <ol style="margin:0;padding-left:1.2rem">
+      <li><strong>3 min:</strong> Pitanje za razred: „Koliko sati dnevno provodite na mrežama? Tko vam bira što ćete vidjeti?” Ne traži se točan odgovor.</li>
+      <li><strong>10 min:</strong> Simulator feeda (odjeljak 1). Svaki učenik na mobitelu, ili zajedno na projektoru tako da razred glasa za ❤️ ili ⏭️. Na kraju usporedite rezultate.</li>
+      <li><strong>12 min:</strong> Odjeljci 2&ndash;4 (zrcalo, usporedba, autonomija). Čitajte naglas, uz pitanja u okvirima.</li>
+      <li><strong>12 min:</strong> Dileme (odjeljak 5) u parovima: svaki par bira jednu i obrazlaže je razredu.</li>
+      <li><strong>8 min:</strong> Kviz i osobni upitnik (učenici ga rješavaju sami, rezultat nikome ne pokazuju).</li>
+    </ol>
+  </div>
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ishodi učenja</span>
+    <p style="margin-bottom:0">Nakon ove lekcije trebaš moći: objasniti kako se <strong>identitet</strong> gradi u odnosu s
+    drugima (Cooleyjevo <strong>zrcalno ja</strong>); objasniti <strong>društvenu usporedbu</strong> i zašto nas mreže
+    navode na nju; opisati kako <strong>algoritam</strong> oblikuje ono što vidimo; povezati to s pojmovima
+    <strong>autonomije</strong> i <strong>autentičnosti</strong>; te prosuditi moralne probleme iz digitalnog života
+    (pristanak za objavu, filteri, sramoćenje).</p>
+  </div>
+
+  <h2 id="feed">1. Simulator: skrolaj 20 objava</h2>
+  <p>Ispred tebe je izmišljena društvena mreža. Za svaku objavu odaberi <strong>❤️ Sviđa mi se</strong> ili
+  <strong>⏭️ Dalje</strong>, iskreno, kao da si sam/sama. Desno pratiš što algoritam „misli” o tebi.</p>
+
+  <div class="feed-wrap">
+    <div class="mobitel" aria-live="polite">
+      <div class="ekran">
+        <div class="traka-gore"><span>Skrolaj</span><span id="brojac">1 / 20</span></div>
+        <div class="objava" id="objava"></div>
+      </div>
+    </div>
+    <div class="profil">
+      <h3>Kako te algoritam vidi</h3>
+      <p style="font-size:.88rem;color:var(--siva)">Udio pojedine teme u objavama koje ti algoritam bira.</p>
+      <div id="kategorije"></div>
+      <div id="sazetak"></div>
+    </div>
+  </div>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Kako to radi u stvarnosti</span>
+    <p style="margin-bottom:0">Ovaj simulator je jako pojednostavljen. Prave mreže ne prate samo lajkove, nego i <strong>koliko
+    dugo</strong> gledaš objavu, vraćaš li se na nju, kome je šalješ i što preskačeš. Cilj algoritma nije da budeš sretan/sretna
+    ili pametniji/pametnija, nego da <strong>ostaneš što dulje</strong>, jer to donosi zaradu od oglasa. Zato su mreže često
+    sklone sadržaju koji izaziva jake emocije, osobito ljutnju. Primijeti da smo i mi u simulatoru objavama „drama”
+    dali malu prednost.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="zrcalo">2. Zrcalno ja: vidiš se očima drugih</h2>
+  <p>Američki sociolog <strong>Charles Horton Cooley</strong> napisao je 1902. da svatko od nas ima
+  <strong>„zrcalno ja”</strong> (engl. <em>looking-glass self</em>): sliku o sebi gradimo i po tome kako zamišljamo da nas
+  drugi vide. To se događa u tri koraka.</p>
+
+  <div class="zrcalo">
+    <div class="card"><h3>Zamišljam kako izgledam drugima</h3><p style="margin:0">„Kakav/kakva sam im na ovoj fotki?”</p></div>
+    <div class="card"><h3>Zamišljam kako me procjenjuju</h3><p style="margin:0">„Misle li da sam zanimljiv/zanimljiva, lijep/lijepa, smiješan/smiješna?”</p></div>
+    <div class="card"><h3>Iz toga osjećam nešto o sebi</h3><p style="margin:0">Ponos ili sram. I to postaje dio onoga što mislim da jesam.</p></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Što se promijenilo?</span>
+    <p style="margin-bottom:0">Cooley je mislio na obitelj, prijatelje i susjede, desetak ljudi koje poznaješ. Danas je
+    zrcalo <strong>javno, brojčano i stalno upaljeno</strong>: lajkovi, pregledi i komentari stotina ljudi koje ne poznaješ.
+    <strong>Što mislite: je li veće zrcalo dovelo do točnije ili do iskrivljenije slike o sebi?</strong></p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="usporedba">3. Tuđi najbolji trenuci, moji obični dani</h2>
+  <p>Psiholog <strong>Leon Festinger</strong> opisao je 1954. <strong>društvenu usporedbu</strong>: ljudi procjenjuju sebe
+  uspoređujući se s drugima. To je normalno i ponekad korisno, jer nas motivira. Ali na mrežama je usporedba
+  nepravedna.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🎬</span>
+      <h3>Izlog i kuhinja</h3>
+      <p>Svoje dane vidiš <em>iza kulisa</em>: dosadu, prištić, svađu s mamom. Tuđe vidiš kao <strong>izlog</strong>: najbolju fotku
+      od dvadeset, s filterom, s mora. Uspoređuješ svoju kuhinju s tuđim izlogom.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">📈</span>
+      <h3>Uvijek netko bolji</h3>
+      <p>U razredu si možda najbolji/najbolja u nečemu. Na mreži uvijek postoji netko na svijetu tko je ljepši, bogatiji,
+      talentiraniji. Usporedba prema gore postaje beskrajna.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🔢</span>
+      <h3>Vrijednost u brojkama</h3>
+      <p>Lajkovi pretvaraju nešto neizmjerljivo, koliko te ljudi cijene, u broj. A brojevi se mogu uspoređivati, rangirati i
+      gubiti.</p>
+    </div>
+  </div>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Znali su</span>
+    <p style="margin-bottom:0">Godine 2021. novinari <em>Wall Street Journala</em> objavili su interna istraživanja tvrtke koja
+    je vlasnik Instagrama. Na jednom slajdu pisalo je: <em>„Kod jedne od tri tinejdžerice pogoršavamo probleme sa slikom o
+    tijelu.”</em> Tvrtka je istraživanja znala, ali ih nije objavila. Nakon toga su mnoge države počele mijenjati pravila:
+    EU zabranjuje platformama da maloljetnicima prikazuju oglase na temelju njihova profila, a Australija je od prosinca
+    2025. zabranila otvaranje računa na velikim mrežama mlađima od 16 godina.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="autonomija">4. Tko bira: ti ili algoritam?</h2>
+  <p>Sjeti se 13. lekcije i Kanta: <strong>autonomija</strong> znači da sam/sama sebi daješ pravilo, umjesto da ti ga daje
+  netko drugi. Na mrežama se postavlja novo pitanje: jesu li moji ukusi, mišljenja i želje doista <em>moji</em>, ili sam ih
+  naučio/naučila od feeda koji je bio složen da me zadrži?</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🔑</span>
+      <h3>Autonomija</h3>
+      <p>Biraš ono što, kad dobro promisliš, stvarno želiš. Možeš objasniti <em>zašto</em> nešto voliš, i to objašnjenje nije
+      „pojavilo mi se”.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🪞</span>
+      <h3>Autentičnost</h3>
+      <p>Biti svoj/svoja, a ne glumiti ulogu koja donosi lajkove. Ne znači da ne smiješ birati najbolju fotku, nego da profil
+      ne postane maska iza koje se sakriješ i od sebe.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🫧</span>
+      <h3>Mjehurić</h3>
+      <p>Ako ti algoritam pokazuje samo ono što već voliš, sve manje susrećeš drugačije. Identitet se gradi i u susretu s
+      onim što <em>nismo</em>, a mjehurić nam to uskraćuje.</p>
+    </div>
+  </div>
+
+  <blockquote>
+    Nije problem što gledamo u zrcalo. Problem je kad zaboravimo da zrcalo ima vlasnika, i da je on ugradio iskrivljenje.
+  </blockquote>
+
+  <h3>Osobni upitnik (samo za tebe)</h3>
+  <p>Odgovori iskreno. Ništa se ne sprema i nitko ne vidi tvoj rezultat.</p>
+  <div class="sort-igra upitnik" id="upitnik"></div>
+  <p class="rezultat" id="rez-upitnik"></p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="dileme">5. Dileme</h2>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema 1: smiješna fotka</span>
+    <p>Na izletu si snimio/snimila prijateljicu u trenutku kad je pala u blato. Fotka je urnebesna i sigurno bi skupila
+    stotine lajkova. Ona je još nije vidjela.</p>
+    <div class="izbor" id="izbor-fotka">
+      <button data-k="a">Objavim. Smiješno je, i ona ima smisla za humor.</button>
+      <button data-k="b">Prvo je pitam smijem li objaviti.</button>
+      <button data-k="c">Pošaljem je samo njoj.</button>
+    </div>
+    <div class="odgovor" id="odg-fotka"></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema 2: filter</span>
+    <p>Aplikacija automatski malo suzi lice, izgladi kožu i posvijetli oči. Svi tvoji prijatelji koriste isti filter.</p>
+    <div class="izbor" id="izbor-filter">
+      <button data-k="a">To je laž. Ne koristim filtere.</button>
+      <button data-k="b">To je kao šminka. Nema veze.</button>
+      <button data-k="c">Ovisi o tome koliko i zašto.</button>
+    </div>
+    <div class="odgovor" id="odg-filter"></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema 3: razredna grupa</span>
+    <p>Netko u razrednu grupu pošalje meme koji ismijava kolegu iz razreda zbog izgleda. Petero ljudi već je reagiralo smajlićem 😂.</p>
+    <div class="izbor" id="izbor-grupa">
+      <button data-k="a">Ništa ne napišem. Nije moj meme.</button>
+      <button data-k="b">Javno napišem da to nije u redu.</button>
+      <button data-k="c">Privatno pišem autoru i kolegi.</button>
+    </div>
+    <div class="odgovor" id="odg-grupa"></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kviz">6. Provjeri se</h2>
+  <p>Odgovori bez listanja gore. Klik na odgovor odmah pokazuje objašnjenje.</p>
+  <div class="kviz" id="kviz-blok"></div>
+  <p class="rezultat" id="rez-kviz"></p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Zadaci za kraj</span>
+    <h3>Odaberi jedan</h3>
+    <p><strong>1. Tjedan bez algoritma.</strong> Tri dana prati koliko vremena provodiš na mrežama (većina mobitela to mjeri
+    sama). Zapiši tri stvari koje si vidio/vidjela, a da ih nisi tražio/tražila. Jesu li te promijenile?</p>
+    <p><strong>2. Profil i ja.</strong> Napiši tri riječi koje opisuju kakav/kakva si na profilu i tri koje opisuju kakav/kakva si
+    kod kuće. U 6&ndash;8 rečenica objasni razliku. Je li ta razlika laž, uloga ili nešto treće?</p>
+    <p style="margin-bottom:0"><strong>3. Pravila za mrežu.</strong> Napiši pet pravila koja bi uveo/uvela da si vlasnik/vlasnica
+    društvene mreže za mlade, a da i dalje zarađuješ. Koje je pravilo najteže uskladiti sa zaradom?</p>
+  </div>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 14 &middot; Etika, 1. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+/* ===================== SIMULATOR FEEDA ===================== */
+const KAT = {
+  fitness:{n:"Fitness", ik:"💪"}, ljepota:{n:"Izgled i moda", ik:"💄"}, gaming:{n:"Gaming", ik:"🎮"},
+  humor:{n:"Humor", ik:"😂"}, glazba:{n:"Glazba", ik:"🎧"}, luksuz:{n:"Luksuz i putovanja", ik:"✈️"},
+  drama:{n:"Drama i svađe", ik:"😡"}, znanost:{n:"Znanost i priroda", ik:"🔭"}, zivotinje:{n:"Životinje", ik:"🐶"}
+};
+const OBJAVE = {
+  fitness:[["@trbusnjaci.365","Prije 6 mjeseci nisam mogla ni jedan sklek. Danas 50. Bez izgovora! 🔥","🏋️"],
+           ["@gym.bro.zg","Ako danas nisi trenirao, netko drugi jest. Misli o tome.","💪"],
+           ["@zdravi.tanjur","Što jedem u danu da bih izgledao ovako (link u opisu, 20 % popusta)","🥗"],
+           ["@trci.lana","Prvi polumaraton! Mislila sam da neću preživjeti.","🏃‍♀️"]],
+  ljepota:[["@glow.by.mia","Moja jutarnja rutina u 12 koraka ✨ koža kao staklo","🧴"],
+           ["@outfit.check","Ako ovo nemaš u ormaru, nisi in ove sezone","👗"],
+           ["@lice.bez.mane","Prije i poslije: novi filter koji svi koriste 😍","🪞"],
+           ["@stil.na.budzet","Kako izgledati skupo s 20 eura","🛍️"]],
+  gaming:[["@noscope.kralj","Clutch 1v5 u zadnjoj rundi, pogledaj do kraja","🎮"],
+          ["@retro.pikseli","Igre koje su vam ukrale djetinjstvo, dio 7","👾"],
+          ["@speedrun.hr","Novi svjetski rekord? Gotovo...","⏱️"],
+          ["@lvl.up.lucija","Moj setup nakon dvije godine štednje","🖥️"]],
+  humor:[["@meme.dnevnik","Kad profesor kaže 'samo kratko ponavljanje' 💀","😂"],
+         ["@mačka.u.krizi","Moja mačka kad čuje vrećicu od sira","🧀"],
+         ["@slavonski.humor","Baka objašnjava WiFi","👵"],
+         ["@ironija.dana","Nitko: / Apsolutno nitko: / Ja u 3 ujutro:","🙃"]],
+  glazba:[["@beat.lab","Napravio sam beat samo od zvukova iz kuhinje","🥁"],
+          ["@gitara.za.pocetnike","3 akorda = 100 pjesama","🎸"],
+          ["@koncert.hr","Ovako je izgledala Arena sinoć","🎤"],
+          ["@vinil.kutak","Ploča koja mi je promijenila život","💿"]],
+  luksuz:[["@zivot.na.jahti","Ponedjeljak? Ne znam što je to 🛥️","🛥️"],
+          ["@digitalni.nomad","Radim 2 sata dnevno s Balija. Pitaj me kako (tečaj u biografiji)","🏝️"],
+          ["@sat.od.50k","Unboxing novog sata koji košta kao auto","⌚"],
+          ["@pet.zvjezdica","Doručak u hotelu u Dubaiju","🍳"]],
+  drama:[["@istina.boli","NEVJEROJATNO što je ova influencerica napravila fanovima 😡😡","🔥"],
+         ["@oni.vs.mi","Ako se ne slažeš s ovim, makni se s mog profila","😤"],
+         ["@skandal.danas","Procurili screenshotovi! Pogledaj prije nego obrišu","📸"],
+         ["@rasprava.zone","Generacija Z je najlijenija u povijesti. Slažeš li se?","🗯️"]],
+  znanost:[["@svemir.zovi","Ova slika teleskopa James Webb prikazuje svjetlo staro 13 milijardi godina","🌌"],
+           ["@biologija.wow","Hobotnica ima tri srca i plavu krv","🐙"],
+           ["@kemija.u.kuhinji","Zašto luk tjera suze (i kako to spriječiti)","🧅"],
+           ["@planinari.hr","Velebit u izlasku sunca, bez filtera","🏔️"]],
+  zivotinje:[["@psi.iz.azila","Max čeka dom već 400 dana. Podijeli 🐾","🐕"],
+             ["@mače.dana","Prvi put vidi snijeg","🐈"],
+             ["@farma.vlado","Koza koja misli da je pas","🐐"],
+             ["@ptice.zagreb","Sjenica na prozoru svako jutro u 7:15","🐦"]]
+};
+const KLJUCEVI = Object.keys(KAT);
+const UKUPNO = 20;
+let tezine, brojac, iskoristeno, trenutna, lajkovi;
+
+function reset(){
+  tezine = {}; KLJUCEVI.forEach(k => tezine[k] = 1);
+  tezine.drama = 1.3; // mala prednost sadržaju koji izaziva emocije
+  brojac = 0; iskoristeno = {}; lajkovi = 0; trenutna = null;
+  document.getElementById('sazetak').innerHTML = '';
+  sljedeca();
+}
+function udjeli(){
+  const z = KLJUCEVI.reduce((a, k) => a + tezine[k], 0);
+  const u = {}; KLJUCEVI.forEach(k => u[k] = tezine[k] / z); return u;
+}
+function izaberiKat(){
+  const u = udjeli(); let r = Math.random(), a = 0;
+  for (const k of KLJUCEVI) { a += u[k]; if (r < a) return k; }
+  return KLJUCEVI[KLJUCEVI.length - 1];
+}
+function izaberiObjavu(k){
+  const lista = OBJAVE[k]; iskoristeno[k] = (iskoristeno[k] || 0) + 1;
+  return lista[(iskoristeno[k] - 1) % lista.length];
+}
+function crtajProfil(){
+  const u = udjeli();
+  const vrh = KLJUCEVI.reduce((a, k) => u[k] > u[a] ? k : a, KLJUCEVI[0]);
+  document.getElementById('kategorije').innerHTML = KLJUCEVI
+    .slice().sort((a, b) => u[b] - u[a])
+    .map(k => '<div class="red-kat"><span>' + KAT[k].ik + ' ' + KAT[k].n + '</span><div class="t"><span class="' +
+      (k === vrh ? 'vrh' : '') + '" style="width:' + Math.round(u[k] * 100) + '%"></span></div><span class="v">' +
+      Math.round(u[k] * 100) + ' %</span></div>').join('');
+}
+function sljedeca(){
+  crtajProfil();
+  const el = document.getElementById('objava');
+  if (brojac >= UKUPNO) { kraj(); return; }
+  const k = izaberiKat(); const o = izaberiObjavu(k); trenutna = k;
+  document.getElementById('brojac').textContent = (brojac + 1) + ' / ' + UKUPNO;
+  el.innerHTML = '<div class="autor"><span class="avatar">' + KAT[k].ik + '</span>' + o[0] + '</div>' +
+    '<div class="slika" aria-hidden="true">' + o[2] + '</div><p class="tekst">' + o[1] + '</p>' +
+    '<span class="oznaka">Tema: ' + KAT[k].n + '</span>' +
+    '<div class="akcije"><button class="lajk" type="button">❤️ Sviđa mi se</button><button class="dalje" type="button">⏭️ Dalje</button></div>';
+  el.querySelector('.lajk').addEventListener('click', () => { tezine[k] *= 1.9; lajkovi++; brojac++; sljedeca(); });
+  el.querySelector('.dalje').addEventListener('click', () => { tezine[k] *= 0.7; brojac++; sljedeca(); });
+}
+function kraj(){
+  const u = udjeli();
+  const red = KLJUCEVI.slice().sort((a, b) => u[b] - u[a]);
+  const vrh = []; let zbroj = 0;
+  for (const k of red) { if (zbroj >= 0.7 || vrh.length === 3) break; vrh.push(k); zbroj += u[k]; }
+  const mali = red.filter(k => u[k] < 0.03 && !vrh.includes(k)).map(k => KAT[k].n.toLowerCase());
+  const opis = vrh.map(k => '<strong>' + KAT[k].n + '</strong> (' + Math.round(u[k] * 100) + ' %)');
+  const tekstVrh = opis.length === 1 ? 'samo jednom temom: ' + opis[0] :
+    (opis.length === 2 ? 'dvjema temama: ' : 'trima temama: ') + opis.slice(0, -1).join(', ') + ' i ' + opis[opis.length - 1];
+  document.getElementById('objava').innerHTML =
+    '<div style="margin:auto;text-align:center"><div style="font-size:3rem">📱</div><p><strong>Skrolao/skrolala si ' + UKUPNO +
+    ' objava i lajkao/lajkala ' + lajkovi + '.</strong></p></div>';
+  document.getElementById('brojac').textContent = 'Kraj';
+  document.getElementById('sazetak').innerHTML = '<div class="sazetak"><p style="margin:0 0 8px">Nakon samo ' + UKUPNO +
+    ' objava algoritam ti <strong>' + Math.round(zbroj * 100) + ' %</strong> feeda puni ' + tekstVrh + '.</p>' +
+    (mali.length ? '<p style="margin:0 0 8px">Gotovo si prestao/prestala viđati: ' + mali.join(', ') + '.</p>' : '') +
+    '<p style="margin:0">Zamisli što se dogodi nakon 2000 objava, koliko ih mnogi pogledaju u tjedan dana. <strong>Je li ovo slika onoga tko jesi, ili onoga što si slučajno lajkao/lajkala u jednom raspoloženju?</strong></p>' +
+    '<button class="btn" type="button" id="ponovi">↻ Skrolaj ponovno</button></div>';
+  document.getElementById('ponovi').addEventListener('click', reset);
+}
+reset();
+
+/* ===================== UPITNIK ===================== */
+const tvrdnjeU = [
+  "Nakon objave provjeravam koliko lajkova ima, i to više puta.",
+  "Izbrisao/izbrisala sam objavu jer nije dobila dovoljno lajkova.",
+  "Nakon skrolanja se ponekad osjećam lošije nego prije.",
+  "Uzmem mobitel 'samo na minutu', a prođe pola sata.",
+  "Snimam ili fotografiram stvari više zbog objave nego zbog sebe.",
+  "Teško mi je zaspati jer prije spavanja još skrolam."
+];
+const odgU = new Array(tvrdnjeU.length).fill(null);
+const up = document.getElementById('upitnik');
+tvrdnjeU.forEach((t, i) => {
+  const s = document.createElement('div'); s.className = 'stavka';
+  s.innerHTML = '<span>' + t + '</span><div class="dn"><button type="button" data-v="1">Često</button><button type="button" data-v="0">Rijetko</button></div>';
+  s.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    s.querySelectorAll('button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+    odgU[i] = Number(b.dataset.v); ocijeni();
+  }));
+  up.appendChild(s);
+});
+function ocijeni(){
+  if (odgU.some(x => x === null)) return;
+  const z = odgU.reduce((a, b) => a + b, 0);
+  document.getElementById('rez-upitnik').textContent =
+    z <= 1 ? 'Čini se da ti upravljaš mrežama, a ne one tobom. Pitaj se ipak: biraš li ti što vidiš, ili samo ne primjećuješ da ne biraš?' :
+    z <= 3 ? 'Kao i većina ljudi, ponekad ti upravljaš mrežama, a ponekad one tobom. Odaberi jednu naviku s popisa i probaj je tjedan dana promijeniti.' :
+             'Mreže ti zauzimaju puno mjesta i vjerojatno utječu na raspoloženje. To nije tvoja „mana”: aplikacije su dizajnirane da tako djeluju. Probaj jednu malu promjenu, npr. mobitel izvan sobe pri spavanju, i prati kako se osjećaš.';
+}
+
+/* ===================== DILEME ===================== */
+function postaviIzbor(idIzbor, idOdgovor, tekstovi){
+  const blok = document.getElementById(idIzbor), izlaz = document.getElementById(idOdgovor);
+  blok.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    blok.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+    b.classList.add('aktivan'); izlaz.innerHTML = tekstovi[b.dataset.k]; izlaz.classList.add('vidljiv');
+  }));
+}
+postaviIzbor('izbor-fotka','odg-fotka',{
+  a:"<strong>Pretpostavljeni pristanak.</strong> Možda ona stvarno ima smisla za humor. Ali odluku o njezinu licu i njezinu trenutku donio/donijela si ti. Na internetu objava ostaje zauvijek i može je vidjeti bilo tko: buduća škola, poslodavac, netko tko je ne voli. Sjeti se zlatnog pravila iz 12. lekcije: bi li ti htio/htjela da netko tako postupi s tobom?",
+  b:"<strong>Pristanak.</strong> Najsigurniji i najpošteniji put: ona odlučuje o svojoj slici. Ako kaže „da”, sve je u redu i vjerojatno ćete se zajedno smijati. Ako kaže „ne”, nisi izgubio/izgubila prijatelja zbog stotinu lajkova od nepoznatih ljudi.",
+  c:"<strong>Smijeh bez publike.</strong> Lijepo: trenutak ostaje između vas. Primijeti da je ovdje smijeh <em>s njom</em>, a ne <em>na njezin račun</em>. To je razlika između šale i sramoćenja."
+});
+postaviIzbor('izbor-filter','odg-filter',{
+  a:"<strong>Dosljedno, ali strogo.</strong> Imaš pravo: filter koji mijenja lice prikazuje nešto što nije istina. Ali je li svaka obrada laž? I fotografi biraju svjetlo i kut. Možda je važnije pitanje: <em>skriva li</em> filter nešto zbog čega se sramim?",
+  b:"<strong>Usporedba sa šminkom.</strong> Djelomično vrijedi. Ali šminku svi vide kao šminku, a filter je često nevidljiv, pa drugi misle da tako stvarno izgledaš. Ako svi koriste isti filter koji sužava lice, mijenja se i predodžba o tome kako lice „treba” izgledati. Tko onda postavlja mjerilo ljepote?",
+  c:"<strong>Etika mjere.</strong> Aristotel bi bio zadovoljan (sjeti se zlatne sredine iz 6. lekcije). Između „nikad” i „uvijek” postoji razumna mjera: zabavni filteri koji su očito filteri nisu problem, a oni koji nevidljivo mijenjaju tijelo mogu biti. Pitaj se i <em>zašto</em> ga koristiš: iz zabave ili zato što se bez njega ne usudiš pokazati?"
+});
+postaviIzbor('izbor-grupa','odg-grupa',{
+  a:"<strong>Šutnja promatrača.</strong> Formalno nisi ništa učinio/učinila. Ali kolega vidi da je petero ljudi reagiralo smijehom, a nitko se nije pobunio. Za njega tvoja šutnja izgleda kao još jedan glas za. Psiholozi to zovu <em>efektom promatrača</em>: što je više svjedoka, svatko manje osjeća odgovornost.",
+  b:"<strong>Hrabro.</strong> Pokazuješ ostalima da to nije normalno, a često je dovoljan jedan glas pa da se i drugi usude reći isto. Pazi samo da ne napadneš autora istim tonom, jer onda imaš dvije svađe umjesto jedne.",
+  c:"<strong>Mudro.</strong> Autoru daješ priliku da sam obriše meme bez javnog sramoćenja, a kolegi pokazuješ da nije sam. To je možda najučinkovitije. Ako autor ne obriše, uvijek možeš korak dalje: javno ili razredniku."
+});
+
+/* ===================== KVIZ ===================== */
+const pitanja = [
+  {p:"Što je Cooleyjevo „zrcalno ja”?",
+   o:["Navika gledanja u ogledalo", "Slika o sebi koju gradimo i prema tome kako zamišljamo da nas drugi vide i procjenjuju", "Profilna fotografija", "Psihološki poremećaj"],
+   t:1, obj:"Charles H. Cooley, 1902.: zamišljam kako izgledam drugima, zamišljam njihovu procjenu i iz toga osjećam ponos ili sram."},
+  {p:"Zašto je društvena usporedba na mrežama često „nepravedna”?",
+   o:["Zato što su svi lažljivci", "Zato što svoj život vidimo iza kulisa, a tuđi kao odabrani izlog najboljih trenutaka", "Zato što je zabranjena", "Nije nepravedna"],
+   t:1, obj:"Festinger (1954.) je opisao društvenu usporedbu kao normalnu, ali mreže je iskrivljuju."},
+  {p:"Koji je glavni cilj algoritma većine društvenih mreža?",
+   o:["Da korisnik bude što pametniji", "Da korisnik ostane što dulje na mreži", "Da korisnik vidi što više različitih mišljenja", "Da korisnik manje koristi mobitel"],
+   t:1, obj:"Što dulje ostaješ, to više oglasa vidiš. Zato algoritmi daju prednost sadržaju koji nas zadržava, često i onome koji izaziva ljutnju."},
+  {p:"Što znači autonomija u odnosu na društvene mreže?",
+   o:["Koristiti mreže bez interneta", "Birati sadržaj i vrijednosti iz vlastitog promišljanja, a ne samo zato što ih je feed nametnuo", "Nikad ne koristiti mreže", "Imati puno pratitelja"],
+   t:1, obj:"Autonomija (Kant, 13. lekcija) znači sam sebi davati pravilo. Pitanje je jesu li moje želje doista moje."},
+  {p:"Prije objave tuđe fotografije najvažnije je…",
+   o:["da je fotografija kvalitetna", "da osoba na fotografiji pristane", "da ima smiješan opis", "da je objavimo brzo"],
+   t:1, obj:"Pristanak poštuje dostojanstvo i pravo druge osobe da sama odlučuje o svojoj slici."},
+  {p:"Kako se zove pojava da se u grupi ljudi svatko osjeća manje odgovornim reagirati na nepravdu?",
+   o:["Zrcalno ja", "Efekt promatrača", "Zlatna sredina", "Društvena usporedba"],
+   t:1, obj:"Efekt promatrača: što je više svjedoka, svatko čeka da reagira netko drugi. Zato je jedan glas važan."}
+];
+const kviz = document.getElementById('kviz-blok');
+let tocno = 0, rijeseno = 0;
+pitanja.forEach((q, i) => {
+  const blok = document.createElement('div'); blok.className = 'pitanje-blok';
+  let html = '<p class="tekst">' + (i+1) + '. ' + q.p + '</p><div class="opcije">';
+  q.o.forEach((opt, j) => { html += '<button data-j="' + j + '">' + opt + '</button>'; });
+  html += '</div><div class="objasnjenje">' + q.obj + '</div>';
+  blok.innerHTML = html; kviz.appendChild(blok);
+  blok.querySelectorAll('.opcije button').forEach(b => b.addEventListener('click', () => {
+    if (blok.dataset.gotovo) return; blok.dataset.gotovo = "1";
+    const j = Number(b.dataset.j);
+    if (j === q.t) { b.classList.add('tocno'); tocno++; }
+    else { b.classList.add('netocno'); blok.querySelectorAll('.opcije button')[q.t].classList.add('tocno'); }
+    blok.querySelector('.objasnjenje').classList.add('vidljiv'); rijeseno++;
+    if (rijeseno === pitanja.length) document.getElementById('rez-kviz').textContent = 'Rezultat: ' + tocno + ' / ' + pitanja.length +
+      (tocno === pitanja.length ? ' — izvrsno. Sad zatvori stranicu i idi van. 🙂' : ' — prođi još jednom odjeljke 2 i 3.');
+  }));
+});
+</script>
+
+</body>
+</html>
