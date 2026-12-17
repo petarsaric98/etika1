@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekcija 16 — Heroizam | Etika 1. razred</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .tvrdnja .gumbi{flex-wrap:wrap}
+  .faza{display:inline-block;background:var(--plava);color:#fff;border-radius:999px;padding:3px 12px;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:6px}
+  .faza.rim{background:var(--terakota)}
+  .kriteriji{counter-reset:k;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+  .kriteriji .card{position:relative;padding-top:46px}
+  .kriteriji .card::before{counter-increment:k;content:counter(k);position:absolute;top:14px;left:22px;width:28px;height:28px;
+    border-radius:50%;background:var(--zlatna);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html">Etika <span>&middot;</span> 1. razred</a>
+    <nav>
+      <a href="#sto">Što je junak?</a>
+      <a href="#grci">Grci</a>
+      <a href="#rimljani">Rimljani</a>
+      <a href="#etika">Etika heroizma</a>
+      <a href="#dileme">Dileme</a>
+      <a href="#kviz">Kviz</a>
+      <a class="jezik" href="en/index.html" hreflang="en" lang="en">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Lekcija 16</span>
+    <h1>Heroizam</h1>
+    <p class="lead">Herakle je ubio lava golim rukama, a Ahilej je izabrao kratak i slavan život. Rimljanin Cincinat
+    spasio je državu i vratio se oranju. Učenica koja pred cijelim razredom stane uz kolegu kojem se rugaju nema
+    ni mač ni plašt. <strong>Tko je od njih pravi junak, i zašto?</strong></p>
+    <div class="meander" aria-hidden="true"></div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ishodi učenja</span>
+    <p style="margin-bottom:0">Nakon ove lekcije trebaš moći: objasniti podrijetlo i značenje riječi <strong>heroj</strong>; navesti
+    četiri obilježja <strong>herojskog čina</strong>; razlikovati <strong>junaka</strong> od <strong>slavne osobe</strong>; opisati
+    grčke i rimske junake i vrijednosti koje predstavljaju (<em>kleos</em>, <em>arete</em>, <em>metis</em>, <em>virtus</em>,
+    <em>pietas</em>, <em>fides</em>); objasniti <strong>hrabrost kao vrlinu</strong> prema Aristotelu; objasniti pojam
+    <strong>supererogacije</strong>; te prosuditi je li neki čin herojski.</p>
+  </div>
+
+  <ol class="sadrzaj">
+    <li><a href="#uvod">Tko je tvoj junak?</a></li>
+    <li><a href="#sto">Što je junak?</a></li>
+    <li><a href="#grci">Grčki junaci</a></li>
+    <li><a href="#rimljani">Rimski junaci</a></li>
+    <li><a href="#tri">Tri lica heroizma</a></li>
+    <li><a href="#etika">Heroizam kao etička tema</a></li>
+    <li><a href="#vjezba">Vježba: je li ovo heroizam?</a></li>
+    <li><a href="#dileme">Dileme</a></li>
+    <li><a href="#kviz">Provjeri se</a></li>
+  </ol>
+
+  <h2 id="uvod">1. Tko je tvoj junak?</h2>
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Za početak</span>
+    <p>Kad čuješ riječ <strong>„junak”</strong>, koga se prvo sjetiš?</p>
+    <div class="izbor" id="izbor-uvod">
+      <button data-k="a">🦸 Superjunaka iz filma</button>
+      <button data-k="b">⚽ Sportaša ili glazbenika</button>
+      <button data-k="c">🛡️ Povijesnu osobu ili ratnika</button>
+      <button data-k="d">🏠 Nekoga iz obitelji ili susjedstva</button>
+    </div>
+    <div class="odgovor" id="odg-uvod"></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="sto">2. Što je junak?</h2>
+  <p>Grčka riječ <strong>ἥρως</strong> (<em>hērōs</em>) prvotno nije značila „dobar čovjek”, nego
+  <strong>polubog</strong> ili izniman ratnik iz davnih vremena, često dijete boga i smrtnika. Grci su takvim herojima
+  nakon smrti podizali svetišta, prinosili im žrtve i molili ih za zaštitu. Heroj je bio <em>veći od običnog čovjeka</em>,
+  ali ne nužno i <em>bolji</em>: Herakle je bio jak i nagao, a Ahilej hrabar i okrutan.</p>
+  <p>S vremenom se značenje promijenilo. Danas junakom zovemo onoga tko <strong>za druge</strong> čini nešto što od njega
+  nitko nije mogao zahtijevati. Psiholozi <strong>Zeno Franco</strong>, <strong>Kathy Blau</strong> i <strong>Philip
+  Zimbardo</strong> (2011.) predložili su četiri obilježja herojskog čina:</p>
+
+  <div class="kriteriji">
+    <div class="card"><h3>Dobrovoljan je</h3><p style="margin:0">Nitko te nije prisilio. Onaj tko je gurnut u opasnost nije junak, nego žrtva.</p></div>
+    <div class="card"><h3>Služi drugima</h3><p style="margin:0">Pomaže osobi, skupini ili zajednici u nevolji, ili brani neku moralnu vrijednost.</p></div>
+    <div class="card"><h3>Uključuje rizik</h3><p style="margin:0">Rizik za život, zdravlje, posao, ugled ili društveni položaj. Bez rizika je to dobrota, ali ne heroizam.</p></div>
+    <div class="card"><h3>Ne čeka nagradu</h3><p style="margin:0">Junak ne djeluje zbog slave, novca ili lajkova, iako ih kasnije može dobiti.</p></div>
+  </div>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Junak nije isto što i slavna osoba</span>
+    <p style="margin-bottom:0">Američki povjesničar <strong>Daniel Boorstin</strong> napisao je 1961.: <em>„Slavna osoba je netko poznat
+    po tome što je poznat.”</em> Junaka je proslavilo djelo, a slavna osoba je slavna zbog same slave. Junak može ostati
+    potpuno nepoznat, a mnogi poznati ljudi nisu učinili ništa herojsko. Na mrežama je lako zamijeniti jedno drugim.</p>
+  </div>
+
+  <h3>Junakovo putovanje</h3>
+  <p>Američki proučavatelj mitova <strong>Joseph Campbell</strong> u knjizi <em>Junak s tisuću lica</em> (1949.) primijetio je
+  da gotovo sve priče o junacima, od Gilgameša do Odiseja, imaju isti obrazac, koji je nazvao <strong>monomit</strong>:
+  junak <em>odlazi</em> iz poznatog svijeta, prolazi <em>kušnje</em> i <em>preobražaj</em> te se <em>vraća</em> s nečim što
+  pomaže zajednici. Video objašnjava kako.</p>
+
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/Hhk4N9A0oCA" title="Video: Što čini junaka? (TED-Ed)" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TED-Ed: <em>What makes a hero?</em> (Matthew Winkler), o Campbellovu junakovu putovanju. Video ne radi?
+  <a href="https://www.youtube.com/watch?v=Hhk4N9A0oCA" target="_blank" rel="noopener">Otvori ga na YouTubeu</a>. Titlovi se mogu uključiti.</p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="grci">3. Grčki junaci</h2>
+  <p>Svaki grčki junak utjelovljuje jednu vrijednost, ali gotovo svaki ima i tamnu stranu. Grci nisu pričali priče o
+  savršenim ljudima, nego o <strong>velikim</strong> ljudima, a to nije isto.</p>
+
+  <div class="mit">
+    <div class="simbol">🦁</div>
+    <div>
+      <span class="faza">Snaga i ispaštanje</span>
+      <h3>Herakle</h3>
+      <p>Zeusov sin i najsnažniji od svih junaka. Ali Hera ga je mrzila i poslala mu ludilo u kojem je ubio vlastitu ženu i
+      djecu. Kad se osvijestio, htio je umrijeti. Proročište mu je naložilo da se iskupi služeći kukavnom kralju
+      <strong>Euristeju</strong>, koji mu je zadao <strong>dvanaest nemogućih zadataka</strong>: nemejski lav, lernejska hidra,
+      Augijeve štale, pas Kerber iz podzemlja…</p>
+      <p style="margin-bottom:0"><strong>Etička pouka:</strong> Heraklov heroizam ne počinje snagom, nego <strong>krivnjom</strong>.
+      Dvanaest zadataka nisu putovanje po slavu, nego <em>ispaštanje</em>: preuzimanje odgovornosti za strašno djelo, iako ga je
+      počinio u ludilu. U <a href="lekcija9.html">9. lekciji</a> vidjeli smo i mladog Herakla na raskrižju između Vrline i Poroka.</p>
+    </div>
+  </div>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/nIIjhAuC76g" title="Video: Mit o Heraklu (TED-Ed)" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TED-Ed: <em>The myth of Hercules: 12 labors in 8-bits</em> (Alex Gendler).
+  <a href="https://www.youtube.com/watch?v=nIIjhAuC76g" target="_blank" rel="noopener">Otvori na YouTubeu</a>.</p>
+
+  <div class="mit">
+    <div class="simbol">🏛️</div>
+    <div>
+      <span class="faza">Slava (kleos)</span>
+      <h3>Ahilej</h3>
+      <p>Najveći ratnik pod Trojom. Majka Tetida rekla mu je da može birati: dug i miran život bez slave, ili kratak život
+      i <strong>vječnu slavu</strong> (<em>kleos</em>). Izabrao je slavu. Za Grke je heroj onaj čije ime živi i nakon smrti,
+      u pjesmama.</p>
+      <p style="margin-bottom:0"><strong>Etička pouka:</strong> Ahilejev heroizam je <em>osoban</em>: bori se za vlastitu čast. Kad ga je
+      Agamemnon uvrijedio, povukao se iz borbe i pustio da drugi Grci ginu. Kad mu je ubijen prijatelj, iživljavao se na
+      Hektorovu tijelu. U <em>Odiseji</em> njegova sjena kaže Odiseju da bi radije bio sluga siromaha na zemlji nego kralj svih
+      mrtvih. Je li slava vrijedila? (<a href="lekcija9.html">9.</a> i <a href="lekcija11.html">11. lekcija</a>)</p>
+    </div>
+  </div>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/YYZCpJmHAqI" title="Video: Najveći ratnik grčke mitologije (TED-Ed)" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TED-Ed: <em>Greek mythology's greatest warrior</em> (Iseult Gillespie), o Ahileju.
+  <a href="https://www.youtube.com/watch?v=YYZCpJmHAqI" target="_blank" rel="noopener">Otvori na YouTubeu</a>.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🛡️</span>
+      <h3>Hektor: dužnost</h3>
+      <p>Trojanski princ ne bori se za slavu, nego za grad, ženu i sina. Zna da će poginuti i ipak izlazi pred Ahileja.
+      Mnogi čitatelji smatraju ga najplemenitijim junakom <em>Ilijade</em>, iako je na strani gubitnika
+      (<a href="lekcija15.html">15. lekcija</a>).</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🧭</span>
+      <h3>Odisej: lukavstvo (metis)</h3>
+      <p>Ne pobjeđuje snagom, nego <strong>pameću</strong> i <strong>izdržljivošću</strong>: trojanski konj, Kiklop, sirene. Deset godina
+      putuje kući, ali lukavstvo ga vodi i u laž i okrutnost, kao kad je podmetnuo dokaze nevinom Palamedu
+      (<a href="lekcija7.html">7. lekcija</a>).</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🧵</span>
+      <h3>Tezej: oslobodilac</h3>
+      <p>Dobrovoljno se javio među mlade koje je Atena slala na Kretu kao danak Minotauru. Uz Arijadninu nit ubio je čudovište
+      i oslobodio grad. Ali Arijadnu, koja mu je spasila život, ostavio je samu na otoku Naksu.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">⚖️</span>
+      <h3>Antigona: moralna hrabrost</h3>
+      <p>Nema mač ni vojsku. Ipak, sama se suprotstavlja kralju jer smatra da je zakon savjesti iznad kraljeve naredbe, i
+      plaća životom. To je heroizam bez nasilja (<a href="lekcija3.html">3. lekcija</a>).</p>
+    </div>
+  </div>
+
+  <div class="mit">
+    <div class="simbol">🔥</div>
+    <div>
+      <span class="faza">Žrtva za druge</span>
+      <h3>Prometej</h3>
+      <p style="margin-bottom:0">Titan koji je ukrao vatru od bogova i dao je ljudima, znajući kakva ga kazna čeka: Zeus ga je
+      prikovao za stijenu, a orao mu je svaki dan kljucao jetra. Prometej je možda najčišći primjer heroizma prema
+      Zimbardovim mjerilima: dobrovoljno, <strong>za druge</strong>, uz golem rizik i bez nade u nagradu
+      (<a href="lekcija1.html">1.</a> i <a href="lekcija3.html">3. lekcija</a>).</p>
+    </div>
+  </div>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/U_u91SjrEOE" title="Video: Mit o Prometeju (TED-Ed)" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TED-Ed: <em>The myth of Prometheus</em> (Iseult Gillespie).
+  <a href="https://www.youtube.com/watch?v=U_u91SjrEOE" target="_blank" rel="noopener">Otvori na YouTubeu</a>.</p>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Povijesni junaci: Termopile, 480. pr. Kr.</span>
+    <p style="margin-bottom:0">Kad je golema perzijska vojska napala Grčku, spartanski kralj <strong>Leonida</strong> s tri stotine
+    Spartanaca i nekoliko tisuća saveznika zadržavao ju je u uskom prolazu kod Termopila. Kad je izdajnik pokazao Perzijancima
+    zaobilazni put, Leonida je poslao većinu saveznika kući, a sam je ostao i poginuo. Pjesnik Simonid napisao je za njih
+    natpis: <em>„Putniče, javi Sparti da ovdje ležimo, pokorni njezinim zakonima.”</em></p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="rimljani">4. Rimski junaci</h2>
+  <p>Grčki junak često se bori za svoju slavu. Rimski junak bori se za <strong>Rim</strong>. Rimljani su cijenili tri vrline:
+  <strong>virtus</strong> (hrabrost, muževnost, od <em>vir</em>, muškarac), <strong>pietas</strong> (odanost bogovima, domovini i
+  obitelji) i <strong>fides</strong> (vjernost zadanoj riječi). Većinu ovih priča zapisao je povjesničar <strong>Livije</strong>
+  krajem 1. st. pr. Kr. kao primjere za mlade Rimljane.</p>
+
+  <div class="mit">
+    <div class="simbol">👨‍👦</div>
+    <div>
+      <span class="faza rim">Pietas</span>
+      <h3>Eneja</h3>
+      <p>Trojanski junak koji je pobjegao iz zapaljene Troje noseći na leđima starog oca, a za ruku vodeći malog sina. Bogovi
+      su mu odredili da osnuje novu domovinu u Italiji, iz koje će nastati Rim. Na putu je u Kartagi upoznao kraljicu
+      <strong>Didonu</strong> i zaljubio se. Kad su ga bogovi podsjetili na zadaću, otišao je, a Didona je umrla od očaja.</p>
+      <p style="margin-bottom:0"><strong>Etička pouka:</strong> Vergilije ga u <em>Eneidi</em> stalno zove <em>pius Aeneas</em>,
+      „odani Eneja”. Njegov heroizam nije u slavi, nego u <strong>dužnosti</strong> prema obitelji, narodu i budućnosti, i to
+      po cijenu osobne sreće. Je li to vrlina ili hladnoća?</p>
+    </div>
+  </div>
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/p4mbk59rbjE" title="Video: Zašto čitati Vergilijevu Eneidu? (TED-Ed)" loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+  <p class="video-izvor">TED-Ed: <em>Why should you read Virgil's “Aeneid”?</em> (Mark Robinson).
+  <a href="https://www.youtube.com/watch?v=p4mbk59rbjE" target="_blank" rel="noopener">Otvori na YouTubeu</a>.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🌉</span>
+      <h3>Horacije Kokle</h3>
+      <p><strong>Virtus.</strong> Kad je etruščanska vojska krenula na Rim, Horacije je sam (prema nekim verzijama s dvojicom drugova)
+      branio drveni most na Tiberu dok su Rimljani iza njega rušili most. Kad se most srušio, u oklopu je preplivao rijeku.
+      Grad je spašen.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">✋</span>
+      <h3>Mucije Scevola</h3>
+      <p><strong>Virtus.</strong> Mladić koji se uvukao u neprijateljski tabor da ubije etruščanskog kralja Porsenu. Uhvaćen je i stavio
+      je desnu ruku u vatru da pokaže kako se Rimljani ne boje boli. Porsena ga je, zadivljen, pustio i sklopio mir.
+      Nadimak <em>Scaevola</em> znači „ljevak”.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🌾</span>
+      <h3>Cincinat</h3>
+      <p><strong>Odricanje od moći.</strong> Godine 458. pr. Kr. Rimljani su ga pozvali s njegova polja da kao diktator spasi
+      opkoljenu vojsku. Pobijedio je i nakon samo šesnaest dana odrekao se neograničene vlasti i vratio se oranju. Njegov
+      heroizam nije u pobjedi, nego u tome što <strong>vlast nije zadržao</strong>.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🤝</span>
+      <h3>Regul</h3>
+      <p><strong>Fides.</strong> Rimski vojskovođa zarobljen u ratu s Kartagom. Kartažani su ga pustili u Rim da pregovara o miru,
+      a on se zakleo da će se vratiti. U Senatu je savjetovao da se mir <em>ne</em> sklopi, jer to ne bi bilo dobro za Rim.
+      Zatim se, kako je obećao, vratio u Kartagu, gdje su ga, prema predaji, mučili do smrti. Ciceron ga navodi kao primjer
+      da je čast iznad koristi.</p>
+    </div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Primijeti</span>
+    <p style="margin-bottom:0">Neke od ovih priča vjerojatno se nisu dogodile baš tako. Livije ih nije pisao kao vijesti, nego kao
+    <strong>uzore</strong>: priče koje uče mlade što društvo cijeni. Koje bi priče o junacima današnje društvo pričalo svojoj
+    djeci? I što bi one otkrile o našim vrijednostima?</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="tri">5. Tri lica heroizma</h2>
+  <div class="tablica-scroll">
+    <table class="usporedba">
+      <thead><tr><th>&nbsp;</th><th>Grčki junak</th><th>Rimski junak</th><th>Suvremeni (moralni) junak</th></tr></thead>
+      <tbody>
+        <tr><th>Primjer</th><td>Ahilej, Herakle</td><td>Eneja, Cincinat, Regul</td><td>Svakodnevni junaci, zviždači, spasioci</td></tr>
+        <tr><th>Glavna vrijednost</th><td><em>Kleos</em> (slava) i <em>arete</em> (izvrsnost)</td><td><em>Pietas</em>, <em>virtus</em>, <em>fides</em></td><td>Briga za druge i moralna hrabrost</td></tr>
+        <tr><th>Za koga se bori?</th><td>Za vlastitu čast i ime</td><td>Za domovinu i obitelj</td><td>Za ljude u nevolji, često neznance</td></tr>
+        <tr><th>Odakle dolazi?</th><td>Rođen izniman, često polubog</td><td>Ugledan građanin</td><td>Bilo tko</td></tr>
+        <tr><th>Glavno oružje</th><td>Snaga i ratna vještina</td><td>Disciplina i odanost</td><td>Savjest i odlučnost</td></tr>
+        <tr><th>Tamna strana</th><td>Okrutnost, ponos, osveta</td><td>Pojedinac se žrtvuje državi</td><td>Može biti sam i neshvaćen</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="kutija zanimljivost">
+    <span class="nadnaslov">Svakodnevni junak</span>
+    <p style="margin-bottom:0">U siječnju 2007. na stanici njujorške podzemne željeznice mladić je dobio napadaj i pao na tračnice
+    dok je dolazio vlak. Građevinski radnik <strong>Wesley Autrey</strong>, koji je ondje stajao sa svoje dvije kćeri, skočio je za njim,
+    legao preko njega u udubinu između tračnica i pridržao ga dok je vlak prolazio iznad njih. Obojica su preživjela. Upitan
+    zašto je to učinio, rekao je da nije učinio ništa posebno, nego samo vidio nekoga kome treba pomoć. Zimbardo upravo
+    takve ljude naziva primjerom da je <strong>heroizam običan</strong>: ne čeka posebne ljude, nego obične ljude u posebnom trenutku.</p>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="etika">6. Heroizam kao etička tema</h2>
+
+  <h3>Hrabrost kao zlatna sredina</h3>
+  <p>Sjeti se <a href="lekcija6.html">6. lekcije</a>. Za <strong>Aristotela</strong> je hrabrost (<em>andreia</em>) vrlina između
+  dva poroka: <strong>kukavičluka</strong> (premalo hrabrosti) i <strong>ludosti ili drskosti</strong> (previše). Hrabar čovjek nije
+  onaj koji se ničega ne boji, nego onaj koji se boji <em>onoga čega treba</em>, <em>koliko treba</em> i ipak čini ono što je
+  ispravno. Onaj tko riskira život bez razloga, za zabavu ili slavu, nije hrabar, nego nerazborit.</p>
+
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">🐭</span>
+      <h3>Kukavičluk</h3>
+      <p>Previše straha. Šutim dok se kolegi rugaju jer se bojim da će se početi rugati i meni.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🦁</span>
+      <h3>Hrabrost</h3>
+      <p>Strah je tu, ali ga savladavam zbog nečega vrijednog. Kažem „dosta”, iako mi je neugodno.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">💥</span>
+      <h3>Drskost</h3>
+      <p>Premalo straha. Potučem se s trojicom, pa onda moram spašavati i sebe i kolegu.</p>
+    </div>
+  </div>
+
+  <h3>Hrabrost za zlo nije vrlina</h3>
+  <p>U Platonovu dijalogu <em>Lahet</em> Sokrat s dvojicom vojskovođa pokušava definirati hrabrost i dolazi do toga da hrabrost bez
+  <strong>znanja o tome što je dobro</strong> nije prava vrlina. Pljačkaš koji se ne boji policije možda je odvažan, ali nije
+  junak. Zato heroizam nije samo pitanje <em>koliko</em> riskiraš, nego i <em>za što</em>.</p>
+
+  <h3>Više od dužnosti: supererogacija</h3>
+  <div class="kutija definicija">
+    <span class="nadnaslov">Ključni pojam</span>
+    <h3>Supererogacija</h3>
+    <p style="margin-bottom:0">(lat. <em>supererogare</em>, isplatiti više nego što se duguje) Čin koji je <strong>moralno dobar, ali
+    nije dužnost</strong>: nitko te ne bi smio kriviti da ga nisi učinio. Britanski filozof <strong>J. O. Urmson</strong> u eseju
+    <em>Sveci i junaci</em> (1958.) pokazao je da se etika ne može svesti samo na „dužno” i „zabranjeno”: postoje djela koja nadilaze
+    dužnost, i upravo njih zovemo herojskima. Dužan si nazvati hitnu pomoć kad vidiš nesreću. Nisi dužan skočiti pred vlak.
+    Wesley Autrey je skočio.</p>
+  </div>
+
+  <h3>Opasna strana heroizma</h3>
+  <div class="grid">
+    <div class="card">
+      <span class="ikona">⚔️</span>
+      <h3>Junak kao opravdanje rata</h3>
+      <p>Priče o junacima često su služile da mladiće pošalju u rat. Ahilejeva slava privlačila je nove Ahileje. Tko odlučuje
+      tko je junak, i kome to koristi?</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🎭</span>
+      <h3>Tragični junak</h3>
+      <p>Aristotel u <em>Poetici</em> opisuje tragičnog junaka: velikog, ali ne savršenog čovjeka koji propada zbog
+      <strong>pogreške</strong> (<em>hamartia</em>). Ahilej zbog ponosa, Edip zbog neznanja. Junaci nas uče i kako ne treba živjeti.</p>
+    </div>
+    <div class="card">
+      <span class="ikona">🗣️</span>
+      <h3>Nesretna zemlja</h3>
+      <p>U drami <em>Život Galileja</em> Bertolta Brechta učenik uzvikne: „Nesretna zemlja koja nema junaka!” Galilej mu odgovara:
+      <em>„Ne. Nesretna zemlja kojoj su potrebni junaci.”</em> Ako društvo ovisi o tome da netko žrtvuje život, možda nešto u
+      njemu ne valja.</p>
+    </div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="vjezba">7. Vježba: je li ovo heroizam?</h2>
+  <p>Primijeni četiri obilježja (dobrovoljno, za druge, uz rizik, bez nagrade) i Aristotelovu zlatnu sredinu.</p>
+  <div class="sort-igra" id="igra"></div>
+  <p class="rezultat" id="rez-igra"></p>
+
+  <hr class="razdjelnik">
+
+  <h2 id="dileme">8. Dileme</h2>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema 1: Ahilej ili Hektor?</span>
+    <p>Da moraš izabrati jednog uzora za mlađeg brata ili sestru, koga bi izabrao/izabrala?</p>
+    <div class="izbor" id="izbor-uzor">
+      <button data-k="a">Ahileja. Najbolji je u onome što radi i ne odustaje.</button>
+      <button data-k="b">Hektora. Bori se za druge, a ne za sebe.</button>
+      <button data-k="c">Nijednog. Obojica su ratnici, a ja ne želim da mi brat ratuje.</button>
+    </div>
+    <div class="odgovor" id="odg-uzor"></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema 2: Regulovo obećanje</span>
+    <p>Regul je obećao neprijatelju da će se vratiti, znajući da ga ondje čeka smrt. Je li morao održati obećanje?</p>
+    <div class="izbor" id="izbor-regul">
+      <button data-k="a">Da. Riječ je riječ, i neprijatelju.</button>
+      <button data-k="b">Ne. Obećanje dano pod prisilom ne obvezuje.</button>
+      <button data-k="c">Nije morao, ali je to učinio, i zato je junak.</button>
+    </div>
+    <div class="odgovor" id="odg-regul"></div>
+  </div>
+
+  <div class="kutija pitanje">
+    <span class="nadnaslov">Dilema 3: Eneja i Didona</span>
+    <p>Eneja ostavlja ženu koju voli kako bi izvršio dužnost prema svom narodu i budućim generacijama.</p>
+    <div class="izbor" id="izbor-eneja">
+      <button data-k="a">Ispravno. Dužnost prema mnogima važnija je od osobne sreće.</button>
+      <button data-k="b">Pogrešno. Iznevjerio je osobu kojoj je dugovao istinu i odanost.</button>
+      <button data-k="c">Ispravno je otišao, ali način na koji je otišao nije bio u redu.</button>
+    </div>
+    <div class="odgovor" id="odg-eneja"></div>
+  </div>
+
+  <hr class="razdjelnik">
+
+  <h2 id="kviz">9. Provjeri se</h2>
+  <p>Odgovori bez listanja gore. Klik na odgovor odmah pokazuje objašnjenje.</p>
+  <div class="kviz" id="kviz-blok"></div>
+  <p class="rezultat" id="rez-kviz"></p>
+
+  <div class="kutija zadatak">
+    <span class="nadnaslov">Zadaci za kraj</span>
+    <h3>Odaberi jedan</h3>
+    <p><strong>1. Junak iz moje okoline.</strong> Opiši osobu koju poznaješ, a koja je učinila nešto herojsko i nikad zbog toga nije postala
+    slavna. Provjeri njezin čin prema četiri obilježja iz lekcije.</p>
+    <p><strong>2. Novi Livije.</strong> Napiši kratku priču (10&ndash;12 rečenica) o suvremenom junaku, po uzoru na Livijeve priče, koja
+    bi mladima trebala pokazati što današnje društvo cijeni. Na kraju u jednoj rečenici navedi koju vrijednost tvoja priča uči.</p>
+    <p style="margin-bottom:0"><strong>3. Brecht ili Simonid?</strong> „Nesretna zemlja kojoj su potrebni junaci” ili „Putniče, javi Sparti…”?
+    U 8&ndash;10 rečenica objasni koje ti je gledište bliže i zašto.</p>
+  </div>
+
+  <a class="povratak" href="index.html">Natrag na pregled predmeta</a>
+</main>
+
+<footer class="podnozje">
+  <div class="wrap">
+    <p style="margin:0">Lekcija 16 &middot; Etika, 1. razred srednje škole</p>
+  </div>
+</footer>
+
+<script>
+function postaviIzbor(idIzbor, idOdgovor, tekstovi){
+  const blok = document.getElementById(idIzbor), izlaz = document.getElementById(idOdgovor);
+  blok.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    blok.querySelectorAll('button').forEach(x => x.classList.remove('aktivan'));
+    b.classList.add('aktivan'); izlaz.innerHTML = tekstovi[b.dataset.k]; izlaz.classList.add('vidljiv');
+  }));
+}
+
+postaviIzbor('izbor-uvod','odg-uvod',{
+  a:"<strong>Superjunak.</strong> Superjunaci su današnji grčki polubogovi: rođeni ili stvoreni izuzetnima, s moćima koje mi nemamo. Upravo zato je zanimljivo pitanje: bi li Superman bio junak da je neranjiv? Što on uopće riskira? Za Zimbardova mjerila heroj mora nešto <em>izgubiti</em>.",
+  b:"<strong>Sportaš ili glazbenik.</strong> Divimo im se zbog <em>izvrsnosti</em>, kao što su se Grci divili Ahilejevoj snazi (<em>arete</em>). Ali izvrsnost nije isto što i heroizam. Pogodak u zadnjoj sekundi je divan, ali nije za druge i ne riskira život. Ili ipak: što je sa sportašem koji javno stane u obranu nekoga, znajući da će izgubiti sponzore?",
+  c:"<strong>Povijesna osoba.</strong> To je klasično, grčko i rimsko poimanje junaka: ratnik, branitelj, osnivač. U ovoj lekciji upoznat ćeš mnoge takve. Pitaj se samo: tko piše povijest, i čije junake pamtimo?",
+  d:"<strong>Netko blizak.</strong> Najsuvremeniji odgovor. Roditelj koji je radio dva posla, baka koja je njegovala bolesnog djeda, susjed koji je pomogao kad nitko nije. Psiholog Zimbardo tvrdi upravo to: heroizam je češći i običniji nego što mislimo. Ostaje pitanje: je li briga za obitelj heroizam ili dužnost? Vratit ćemo se tome kod pojma supererogacije."
+});
+
+postaviIzbor('izbor-uzor','odg-uzor',{
+  a:"<strong>Etika izvrsnosti.</strong> Ahilej doista utjelovljuje <em>arete</em>: biti najbolji u onome što radiš. To je vrijedno. Ali pogledaj što izvrsnost bez mjere radi: zbog uvrijeđene časti pušta prijatelje da ginu, a zbog boli iživljava se na mrtvom tijelu. Aristotel bi rekao da mu nedostaje <em>razbor</em>, koji upravlja svim vrlinama.",
+  b:"<strong>Etika dužnosti.</strong> Hektor se boji, sumnja, ali ostaje, i to za druge. Prema Zimbardovim mjerilima on je bliže pravom junaku od Ahileja. Zanimljivo je da su ga i Grci, iako je bio neprijatelj, prikazivali s velikim poštovanjem. Ipak, i Hektor umire u ratu koji nije trebao početi.",
+  c:"<strong>Kritičko stajalište.</strong> Važna primjedba: mnoge priče o junacima veličaju rat. Ali možeš odvojiti <em>vrlinu</em> od <em>konteksta</em>: Hektorova odgovornost i hrabrost mogu biti uzor i liječniku, vatrogascu ili učenici koja stane uz kolegu, bez ikakvog rata."
+});
+
+postaviIzbor('izbor-regul','odg-regul',{
+  a:"<strong>Etika vjernosti (fides).</strong> Rimljani i Ciceron bi se složili: zadana riječ vrijedi i prema neprijatelju, jer bez toga ne bi bilo moguće ni sklapati mir ni razmjenjivati zarobljenike. Kant bi također rekao da se obećanje ne smije prekršiti radi vlastite koristi. Ali ide li to doista dotle da moraš poći u vlastitu smrt?",
+  b:"<strong>Argument iz prisile.</strong> Danas i pravo kaže da ugovor sklopljen pod prisilom ne vrijedi. Regul je bio zarobljenik i obećanje nije dao slobodno. To je ozbiljan argument. Ali pogledaj posljedicu: kad bi Rimljani tako razmišljali, Kartaga više nikad ne bi pustila nijednog zarobljenika na riječ.",
+  c:"<strong>Supererogacija.</strong> Vrlo zrelo razlikovanje. Moguće je da Regul nije bio <em>dužan</em> vratiti se, i da ga nitko ne bi smio osuditi da je ostao. Upravo zato je njegov čin herojski: učinio je više nego što je bio dužan. To je Urmsonova misao iz <em>Svetaca i junaka</em>."
+});
+
+postaviIzbor('izbor-eneja','odg-eneja',{
+  a:"<strong>Rimsko stajalište.</strong> Za Vergilija i Rimljane Eneja je uzor upravo zato što pobjeđuje osobnu želju radi zajednice. To je <em>pietas</em>. Ali primijeti da tu dužnost plaća Didona, a ne samo on. Smije li netko drugi platiti cijenu tvojeg heroizma?",
+  b:"<strong>Etika bliskosti.</strong> Mnogi današnji čitatelji, ali i neki antički, suosjećali su s Didonom. Eneja joj je dao nadu i zatim otišao. Dužnost prema „narodu” ne briše dužnost prema osobi koja ti je vjerovala. Pitanje je samo može li se ispuniti obje.",
+  c:"<strong>Razlikovanje cilja i načina.</strong> Odlično. Vergilije pokazuje da se Eneja pokušao potajno izvući, a Didona je to otkrila. Odlazak je možda bio nužan, ali je zaslužila istinu i oproštaj, a ne bijeg. I heroj mora poštovati druge ljude na svom putu."
+});
+
+const tvrdnje = [
+  {t:"Vatrogasac ulazi u zapaljenu kuću i iznosi dijete, iako mu smjena završava za pet minuta.", odg:"da",
+   obj:"Dobrovoljno preuzima veći rizik od nužnog, za druge, bez nagrade. Zimbardo i ovakve profesionalce ubraja u heroje, iako je dio toga i njihov posao."},
+  {t:"Influencerica s milijun pratitelja postaje najpoznatija osoba u zemlji.", odg:"ne",
+   obj:"Slava nije heroizam. Boorstin: slavna osoba je „poznata po tome što je poznata”."},
+  {t:"Učenica pred cijelim razredom kaže da je dosta ruganja kolegi, iako zna da će se početi rugati i njoj.", odg:"da",
+   obj:"Svakodnevni moralni heroizam: dobrovoljno, za drugoga, uz društveni rizik, bez nagrade."},
+  {t:"Mladić skoči s mosta od 25 metara u rijeku da snimi video za mreže.", odg:"ne",
+   obj:"Rizik postoji, ali nije za druge. Aristotel bi to nazvao drskošću, a ne hrabrošću."},
+  {t:"Ahilej ubija Hektora i danima vuče njegovo tijelo kako bi osvetio Patrokla.", odg:"sporno",
+   obj:"Hrabrost u dvoboju postoji, ali osveta i skrnavljenje tijela nisu herojski. Velik ratnik, ali ne i moralni uzor."},
+  {t:"Inženjerka otkrije da njezina tvrtka truje rijeku, prijavi to javnosti i ostane bez posla.", odg:"da",
+   obj:"Zviždači su suvremeni junaci: riskiraju karijeru i sigurnost radi zajednice."},
+  {t:"Vojnik po naredbi puca na nenaoružane civile, ne bojeći se ničega.", odg:"ne",
+   obj:"Neustrašivost u službi zla nije vrlina. Sokrat u Lahetu: hrabrost bez znanja o dobru nije prava hrabrost."},
+  {t:"Cincinat se nakon pobjede odriče apsolutne vlasti i vraća se svom polju.", odg:"da",
+   obj:"Heroizam odricanja: odbiti moć koju bi mogao zadržati. U povijesti je to rijetko i dragocjeno."}
+];
+const igra = document.getElementById('igra');
+const IZBORI = [['da','HEROIZAM'],['ne','NIJE HEROIZAM'],['sporno','SPORNO']];
+let tocnihI = 0, odgovorenoI = 0;
+tvrdnje.forEach(x => {
+  const red = document.createElement('div'); red.className = 'tvrdnja';
+  red.innerHTML = '<div class="t">' + x.t + '</div><div class="gumbi">' +
+    IZBORI.map(p => '<button data-v="' + p[0] + '">' + p[1] + '</button>').join('') + '</div><div class="povratna"></div>';
+  igra.appendChild(red);
+  red.querySelectorAll('.gumbi button').forEach(b => b.addEventListener('click', () => {
+    if (red.dataset.gotovo) return; red.dataset.gotovo = "1";
+    b.classList.add('odabran');
+    const dobro = b.dataset.v === x.odg;
+    red.classList.add(dobro ? 'tocno' : 'netocno');
+    const p = red.querySelector('.povratna');
+    const naziv = IZBORI.find(i => i[0] === x.odg)[1];
+    p.innerHTML = (dobro ? '&#9989; Točno. ' : '&#10060; Bolji odgovor: <strong>' + naziv + '</strong>. ') + x.obj;
+    p.classList.add('vidljiv');
+    odgovorenoI++; if (dobro) tocnihI++;
+    if (odgovorenoI === tvrdnje.length) document.getElementById('rez-igra').textContent = 'Rezultat: ' + tocnihI + ' / ' + tvrdnje.length +
+      (tocnihI === tvrdnje.length ? ' — savršeno!' : ' — zapamti: dobrovoljno, za druge, uz rizik, bez nagrade.');
+  }));
+});
+
+const pitanja = [
+  {p:"Što je grčka riječ hērōs prvotno značila?",
+   o:["Dobar čovjek","Polubog ili izniman ratnik iz davnih vremena","Sportaš","Svećenik"], t:1,
+   obj:"Heroj je bio veći od običnog čovjeka, ali ne nužno moralno bolji. Grci su herojima podizali svetišta."},
+  {p:"Koje je od navedenih obilježje herojskog čina prema Francu, Blau i Zimbardu?",
+   o:["Donosi slavu","Uključuje rizik za onoga tko djeluje","Mora ga izvršiti vojnik","Mora biti zapisan u povijesti"], t:1,
+   obj:"Četiri obilježja: dobrovoljno, za druge, uz rizik, bez očekivane nagrade."},
+  {p:"Zašto je Herakle izvršio dvanaest zadataka?",
+   o:["Da postane kralj","Da se iskupi jer je u ludilu ubio ženu i djecu","Da osvoji Helenu","Da nadmaši Ahileja"], t:1,
+   obj:"Heraklov heroizam počinje krivnjom: zadaci su bili ispaštanje."},
+  {p:"Između čega je Ahilej morao birati?",
+   o:["Između dvije božice","Između dugog života bez slave i kratkog sa slavom (kleos)","Između Grka i Trojanaca","Između bogatstva i mudrosti"], t:1,
+   obj:"Izabrao je slavu, a u Odiseji njegova sjena sumnja u taj izbor."},
+  {p:"Koju rimsku vrlinu najviše utjelovljuje „pius Aeneas”?",
+   o:["Fides","Pietas: odanost bogovima, domovini i obitelji","Luxuria","Kleos"], t:1,
+   obj:"Eneja nosi oca iz Troje i ostavlja Didonu radi zadaće prema narodu."},
+  {p:"Zašto se Cincinat smatra junakom?",
+   o:["Jer je osvojio Kartagu","Jer se nakon pobjede odrekao apsolutne vlasti i vratio oranju","Jer je preplivao Tiber","Jer je stavio ruku u vatru"], t:1,
+   obj:"Heroizam odricanja od moći: diktaturu je položio nakon šesnaest dana."},
+  {p:"Prema Aristotelu, hrabrost je zlatna sredina između…",
+   o:["straha i ljutnje","kukavičluka i drskosti","slave i sramote","snage i slabosti"], t:1,
+   obj:"Hrabar se boji onoga čega treba i koliko treba, a ipak čini ispravno (6. lekcija)."},
+  {p:"Što je supererogacija?",
+   o:["Zločin iz nehaja","Moralno dobar čin koji nadilazi dužnost","Zakonska obveza","Vrsta kazne"], t:1,
+   obj:"Urmson, Sveci i junaci (1958.): herojski čini dobri su, ali nisu dužnost, pa nitko nije kriv ako ih ne učini."}
+];
+const kviz = document.getElementById('kviz-blok');
+let tocno = 0, rijeseno = 0;
+pitanja.forEach((q, i) => {
+  const blok = document.createElement('div'); blok.className = 'pitanje-blok';
+  let html = '<p class="tekst">' + (i+1) + '. ' + q.p + '</p><div class="opcije">';
+  q.o.forEach((opt, j) => { html += '<button data-j="' + j + '">' + opt + '</button>'; });
+  html += '</div><div class="objasnjenje">' + q.obj + '</div>';
+  blok.innerHTML = html; kviz.appendChild(blok);
+  blok.querySelectorAll('.opcije button').forEach(b => b.addEventListener('click', () => {
+    if (blok.dataset.gotovo) return; blok.dataset.gotovo = "1";
+    const j = Number(b.dataset.j);
+    if (j === q.t) { b.classList.add('tocno'); tocno++; }
+    else { b.classList.add('netocno'); blok.querySelectorAll('.opcije button')[q.t].classList.add('tocno'); }
+    blok.querySelector('.objasnjenje').classList.add('vidljiv'); rijeseno++;
+    if (rijeseno === pitanja.length) {
+      let poruka;
+      if (tocno === pitanja.length) poruka = ' — herojski rezultat.';
+      else if (tocno >= 6) poruka = ' — vrlo dobro.';
+      else poruka = ' — prođi još jednom odjeljke 2 i 6.';
+      document.getElementById('rez-kviz').textContent = 'Rezultat: ' + tocno + ' / ' + pitanja.length + poruka;
+    }
+  }));
+});
+</script>
+
+</body>
+</html>
